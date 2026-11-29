@@ -1,0 +1,82 @@
+{
+  "startedAt": "2026-11-23T12:38:36.802Z",
+  "method": "Fresh dependency installation, documented npm entry points and real Edge browser against disposable local SQLite",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "S4-D01",
+      "description": "Fresh npm/backend installations provide the dependencies needed for real startup and publication",
+      "actual": {
+        "dependenciesCopied": false,
+        "privateSettingsCopied": false,
+        "frontendInstall": "fresh-npm-install.txt",
+        "backendInstall": "fresh-backend-setup.txt"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "S4-D02",
+      "description": "Documented npm start serves frontend/API and supports a newly registered account and product publication",
+      "actual": {
+        "ports": [
+          5173,
+          8000
+        ],
+        "http": 201
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "S4-D03",
+      "description": "Fresh build matches the repository build; compiled pages, nested routes, assets and API use one origin",
+      "actual": {
+        "compiledAssets": 61,
+        "nestedRoutes": 7,
+        "missingApiAndAsset": [
+          404,
+          404
+        ],
+        "sourceSnapshot": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "COMPILED-BROWSER-REGRESSION",
+      "description": "Existing full browser suite also passes on the freshly built compiled delivery",
+      "actual": {
+        "scenarioGroups": 16
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "S4-D04",
+      "description": "Development-to-compiled startup and a second compiled restart preserve product data, image bytes and private settings",
+      "actual": {
+        "title": "Alpha delivery verification",
+        "price": 19.8,
+        "imageSha256": "d83875ee8ab77ee9af7d4bfef724692a17bb159b51b7bc4c2bc5fffac7b6c20f",
+        "settingsPreserved": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/01-fresh-development-publication.png",
+      "caption": "Freshly installed development entry publishes a product using the uploaded cover.",
+      "route": "/product/1"
+    },
+    {
+      "file": "screenshots/02-compiled-product-after-restart.png",
+      "caption": "Compiled local delivery retrieves the product and uploaded cover created before restarting the service.",
+      "route": "/product/1"
+    },
+    {
+      "file": "screenshots/03-product-after-second-restart.png",
+      "caption": "A second local delivery startup preserves the same product, price and image bytes.",
+      "route": "/product/1"
+    }
+  ],
+  "pageErrors": [],
+  "finishedAt": "2026-11-23T12:40:12.705Z"
+}

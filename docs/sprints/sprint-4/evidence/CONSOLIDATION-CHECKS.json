@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-11-23T12:52:15.828064+00:00",
+  "status": "PASS",
+  "sourceFilesVerified": 207,
+  "compiledFilesVerified": 61,
+  "preservedHistoricalRecordFiles": 98,
+  "currentLocalLinksVerified": 58,
+  "selectedOriginalScreenshots": 12,
+  "sourceSnapshot": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+  "acceptanceGroups": 28,
+  "engineeringTasks": {
+    "sprint4": "3/3",
+    "alpha": "12/12"
+  }
+}

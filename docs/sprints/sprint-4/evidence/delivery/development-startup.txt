@@ -1,0 +1,31 @@
+> fubangbang-frontend@1.0.0 start
+> node scripts/start_local.js
+
+Created private local backend settings; existing settings are never overwritten.
+INFO:     Started server process [35640]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52564 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52566 - "GET /api/health HTTP/1.1" 200 OK
+
+  VITE v6.4.4  ready in 396 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+
+CampusLink: http://127.0.0.1:5173/
+API docs: http://127.0.0.1:8000/docs
+Press Ctrl+C to stop both services.
+INFO:     127.0.0.1:52577 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50500 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50501 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64932 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62530 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62531 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62537 - "POST /api/uploads HTTP/1.1" 201 Created
+INFO:     127.0.0.1:62539 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62540 - "POST /api/products HTTP/1.1" 201 Created
+INFO:     127.0.0.1:53183 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62092 - "GET /api/products/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62093 - "GET /api/products/1/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62094 - "GET /api/products/1/like HTTP/1.1" 200 OK

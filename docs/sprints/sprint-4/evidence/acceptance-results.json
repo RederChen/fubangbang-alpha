@@ -1,0 +1,656 @@
+{
+  "caseCount": 28,
+  "state": "ACCEPTED",
+  "cases": [
+    {
+      "id": "S4-A01",
+      "engineeringTask": "A10",
+      "area": "Accounts and protected routes",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Register independent seller/buyer accounts, log in, and return from a protected route.",
+      "expected": "Valid identities are established; guest access redirects through login.",
+      "plannedEvidence": "Full browser execution log; selected account screenshot.",
+      "status": "PASS",
+      "actual": "Seller and buyer registration/login and protected-route return passed.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A02",
+      "engineeringTask": "A10",
+      "area": "Authentication failures",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Use wrong credentials, interrupt login, expire a stored session.",
+      "expected": "No false authenticated session; feedback and return to login are correct.",
+      "plannedEvidence": "Browser assertions; auth/backend results.",
+      "status": "PASS",
+      "actual": "Wrong-password and interrupted login create no token; invalid stored session is cleared and returns to login.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/backend-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-A03",
+      "engineeringTask": "A10",
+      "area": "Sprint 2 title contract",
+      "method": "npm run test:titles; backend title tests",
+      "action": "Check trimmed 1/30/31 UTF-16-unit boundaries, emoji, blanks, omitted update title and legacy titles.",
+      "expected": "Creation/editing agree; invalid whole updates preserve stored fields; legacy text is not silently truncated.",
+      "plannedEvidence": "Title results JSON and backend JUnit.",
+      "status": "PASS",
+      "actual": "15 title API/browser checks and backend title regressions passed, including legacy correction and rejection persistence.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/title-suite/title-browser-results.json",
+        "evidence/regression/backend-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-A04",
+      "engineeringTask": "A10",
+      "area": "Cover selection validation",
+      "method": "Focused Sprint 3 browser harness plus isolated module checks",
+      "action": "Select genuine JPEG/PNG/WebP, unsupported MIME, oversized, corrupt and empty fixtures.",
+      "expected": "Valid covers render; invalid files are rejected at the correct layer without losing the old cover. Exact 5 MiB is a client-only stubbed check.",
+      "plannedEvidence": "Focused cover JSON and module JSON.",
+      "status": "PASS",
+      "actual": "All three accepted MIME formats uploaded; invalid MIME/over-limit selection sent no upload; corrupt/empty image API rejection passed. M05 verifies only the exact client size boundary.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/cover-suite/cover-browser-results.json",
+        "evidence/regression/module-suite/cover-module-results.json"
+      ]
+    },
+    {
+      "id": "S4-A05",
+      "engineeringTask": "A10",
+      "area": "Cover retry and busy guards",
+      "method": "Focused cover browser/module harnesses",
+      "action": "Interrupt/hold upload, repeat same-file selection, attempt overlapping upload/removal/save/submit.",
+      "expected": "Old cover survives failure, retry succeeds, conflicting actions cannot produce duplicate writes.",
+      "plannedEvidence": "Focused cover/module results.",
+      "status": "PASS",
+      "actual": "Held/failed uploads, same-file retry and upload/submission guards passed, retaining the previous cover and preventing conflicting writes.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/cover-suite/cover-browser-results.json",
+        "evidence/regression/module-suite/cover-module-results.json"
+      ]
+    },
+    {
+      "id": "S4-A06",
+      "engineeringTask": "A10",
+      "area": "Draft restoration",
+      "method": "Focused cover harness and full browser suite",
+      "action": "Save/reload uploaded-cover draft, restore a non-upload image fixture, then publish.",
+      "expected": "Supported fields restore; non-upload draft image is ignored; successful publication clears the draft.",
+      "plannedEvidence": "Cover results and restored-draft screenshot.",
+      "status": "PASS",
+      "actual": "Uploaded-cover draft restored title/price/image; invalid draft image was ignored; successful publication cleared the draft.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/cover-suite/cover-browser-results.json",
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A07",
+      "engineeringTask": "A10",
+      "area": "Product publication and retrieval",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Publish a valid product and retrieve it after refresh and a fresh login.",
+      "expected": "Title, price and uploaded image URL persist and are served correctly.",
+      "plannedEvidence": "Browser/API assertions; saved-product screenshot.",
+      "status": "PASS",
+      "actual": "Published product survived refresh. Added fresh-seller-session assertion retrieved the same title, CNY 25.50 price and cover URL.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/full-browser/full-browser-results.json"
+      ]
+    },
+    {
+      "id": "S4-A08",
+      "engineeringTask": "A10",
+      "area": "Owner product editing",
+      "method": "Focused cover harness and full browser suite",
+      "action": "Edit price/title with an existing asset cover, replace the cover and refresh.",
+      "expected": "Owner edits persist; asset initialization needs no upload; replacement cover persists.",
+      "plannedEvidence": "Cover/title JSON; edited-product screenshot.",
+      "status": "PASS",
+      "actual": "Owner title/price edits and cover replacement persisted. Existing bundled asset cover loaded without reupload.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/cover-suite/cover-browser-results.json",
+        "evidence/regression/title-suite/title-browser-results.json",
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A09",
+      "engineeringTask": "A10",
+      "area": "Cross-account permissions",
+      "method": "Browser/API checks and backend product/forum tests",
+      "action": "Try to change another account's product, post or comment.",
+      "expected": "Unauthorized changes are rejected and stored content remains unchanged.",
+      "plannedEvidence": "403/API assertions and backend results.",
+      "status": "PASS",
+      "actual": "Cross-user product update returned 403 and preserved the replacement cover; forum/comment ownership checks passed in browser/backend scenarios.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/cover-suite/cover-browser-results.json",
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/backend-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-A10",
+      "engineeringTask": "A10",
+      "area": "Search and empty state",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Search products using a matching and a nonmatching query.",
+      "expected": "Server-backed matching results and a clear empty state appear.",
+      "plannedEvidence": "Browser assertions; search screenshot if selected.",
+      "status": "PASS",
+      "actual": "Server-side matching product search and no-match empty state passed.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A11",
+      "engineeringTask": "A10",
+      "area": "Favorites and seller contact",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Favorite/unfavorite, reload and open the seller contact dialog.",
+      "expected": "Favorite state persists and contact belongs to the correct seller.",
+      "plannedEvidence": "Full browser log and API assertions.",
+      "status": "PASS",
+      "actual": "Favorite survived reload, cancellation removed it from the list, and seller contact matched the registered seller.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A12",
+      "engineeringTask": "A10",
+      "area": "Transaction lifecycle",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios; backend trade tests",
+      "action": "Buyer requests trade; seller accepts and completes; inspect both sessions.",
+      "expected": "Request states and available/reserved/sold product states agree across accounts.",
+      "plannedEvidence": "Trade results; completed-transaction screenshot.",
+      "status": "PASS",
+      "actual": "Buyer request, seller acceptance/completion, buyer refresh and final SOLD product state passed; backend trade assertions also passed.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/backend-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-A13",
+      "engineeringTask": "A10",
+      "area": "Failed product writes and deletion",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Interrupt product submission, retry and confirm deletion.",
+      "expected": "Form stays editable; retry creates one product; confirmed deletion persists.",
+      "plannedEvidence": "Full browser log and persisted-state assertions.",
+      "status": "PASS",
+      "actual": "Failed publish left no product and retained editable fields; retry saved; confirmed product deletion persisted as 404.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A14",
+      "engineeringTask": "A10",
+      "area": "Forum publication and management",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Publish/restore forum draft, retry failed write, edit, search/filter and delete an owned post.",
+      "expected": "Saved content persists; ownership and search work; deletion follows confirmation.",
+      "plannedEvidence": "Forum scenario groups; saved-post screenshot.",
+      "status": "PASS",
+      "actual": "Forum draft restoration, failed-write retry, plain-text persistence, owner editing, search/filter and confirmed deletion passed.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A15",
+      "engineeringTask": "A10",
+      "area": "Forum comments",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Submit comments across accounts, interrupt/retry, edit and delete owned comments.",
+      "expected": "Failed input is retained; comment changes persist; other users cannot manage them.",
+      "plannedEvidence": "Forum comments scenario log and API assertions.",
+      "status": "PASS",
+      "actual": "Cross-account comment publication, failed-input retention, durable edit/deletion and owner-only controls passed.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/backend-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-A16",
+      "engineeringTask": "A10",
+      "area": "Likes and unread badge",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Like/unlike products/posts and reload both account sessions.",
+      "expected": "State persists; duplicate likes do not create notification spam; unread badge updates.",
+      "plannedEvidence": "Activity scenario groups and backend results.",
+      "status": "PASS",
+      "actual": "Product/post likes persisted; like cancellation worked; repeated likes did not duplicate unread notifications.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/backend-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-A17",
+      "engineeringTask": "A10",
+      "area": "Notification navigation",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Open notices, mark one/all read, filter unread, follow post and transaction links.",
+      "expected": "Read state persists; unread counts and linked destinations agree.",
+      "plannedEvidence": "Activity results; notification screenshot.",
+      "status": "PASS",
+      "actual": "Notice open/read/read-all, unread filtering, offline retry and post/transaction navigation passed.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt"
+      ]
+    },
+    {
+      "id": "S4-A18",
+      "engineeringTask": "A10",
+      "area": "Missing/offline states",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Open missing products/posts and interrupt list/detail requests, then retry.",
+      "expected": "Real error/empty states are shown; retry recovers without mock success.",
+      "plannedEvidence": "Browser assertions and backend errors.",
+      "status": "PASS",
+      "actual": "Missing product/post and list offline recovery passed. Additional interrupted product-detail GET showed error/Retry and recovered the stored product without mock content.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/detail-recovery/detail-recovery-results.json"
+      ]
+    },
+    {
+      "id": "S4-A19",
+      "engineeringTask": "A10",
+      "area": "Responsive layout and page errors",
+      "method": "Existing full browser suite: scripts/run_e2e.js and imported forum/activity scenarios",
+      "action": "Exercise covered routes at 375/390/440 CSS pixels and collect pageerror events.",
+      "expected": "Covered routes remain usable without horizontal overflow; no uncaught browser page errors.",
+      "plannedEvidence": "Width assertions, error list and selected screenshots.",
+      "status": "PASS",
+      "actual": "Covered market/forum/notification/product routes passed 375/390/440px width checks. Full, cover, title and detail suites reported no uncaught page errors.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/full-browser.txt",
+        "evidence/regression/full-browser/full-browser-results.json",
+        "evidence/regression/cover-suite/cover-browser-results.json",
+        "evidence/regression/title-suite/title-browser-results.json",
+        "evidence/regression/detail-recovery/detail-recovery-results.json"
+      ]
+    },
+    {
+      "id": "S4-A20",
+      "engineeringTask": "A10",
+      "area": "Frontend static checks",
+      "method": "npm run typecheck; npm run build",
+      "action": "Check the selected source and build with the locked dependencies.",
+      "expected": "Both commands exit successfully; current artifacts are distinguished from old releases.",
+      "plannedEvidence": "Type-check/build logs and source fingerprints.",
+      "status": "PASS",
+      "actual": "Frontend type checking and a current production asset build exited successfully.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/frontend-typecheck.txt",
+        "evidence/regression/frontend-build.txt"
+      ]
+    },
+    {
+      "id": "S4-A21",
+      "engineeringTask": "A10",
+      "area": "Backend and deployment-entry regression",
+      "method": "Backend pytest suite against isolated SQLite; deploy/test_start.py",
+      "action": "Run backend tests and the separate deployment entry unit tests with the backend interpreter.",
+      "expected": "No failures; record actual collected/pass/skip counts separately, including PostgreSQL-only skips.",
+      "plannedEvidence": "Backend/deployment logs and separate JUnit reports.",
+      "status": "PASS",
+      "actual": "Backend: 158 passed, 3 PostgreSQL-only skipped. Separate deployment entry: 4 passed. No failed/error cases.",
+      "executedAt": {
+        "from": "2026-11-23T12:23:17.288Z",
+        "through": "2026-11-23T12:25:17.649Z"
+      },
+      "testedSource": {
+        "parentCommit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+        "sourceFingerprints": "evidence/regression-summary.json#testedSource"
+      },
+      "evidence": [
+        "evidence/regression/backend-tests.xml",
+        "evidence/regression/deployment-tests.xml",
+        "evidence/regression/backend.txt",
+        "evidence/regression/deployment-entry.txt"
+      ]
+    },
+    {
+      "id": "S4-D01",
+      "engineeringTask": "A11",
+      "area": "Independent dependency setup",
+      "method": "Fresh delivery reproduction directory",
+      "action": "Copy only selected source; run npm ci and backend setup without borrowing .env, databases or a copied virtual environment.",
+      "expected": "The documented setup succeeds from the selected delivery source.",
+      "plannedEvidence": "Setup logs; tool versions; reproduction directory manifest.",
+      "status": "PASS",
+      "actual": "Fresh npm/backend installations provide the dependencies needed for real startup and publication",
+      "executedAt": {
+        "runtimeFrom": "2026-11-23T12:38:36.802Z",
+        "runtimeThrough": "2026-11-23T12:40:12.705Z"
+      },
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+        "sourceManifest": "evidence/delivery/selected-build-manifest.json#source"
+      },
+      "evidence": [
+        "evidence/delivery/delivery-runtime-results.json",
+        "evidence/delivery/selected-build-manifest.json",
+        "evidence/delivery/package-release.txt",
+        "evidence/delivery/fresh-package-release.txt"
+      ]
+    },
+    {
+      "id": "S4-D02",
+      "engineeringTask": "A11",
+      "area": "Documented local startup",
+      "method": "Isolated reproduction run",
+      "action": "Use documented local SQLite startup; check frontend, /api/health and first-account registration.",
+      "expected": "Both services become ready; routes/API work; existing developer data/settings are not overwritten.",
+      "plannedEvidence": "Startup/health assertions and running screenshot.",
+      "status": "PASS",
+      "actual": "Documented npm start serves frontend/API and supports a newly registered account and product publication",
+      "executedAt": {
+        "runtimeFrom": "2026-11-23T12:38:36.802Z",
+        "runtimeThrough": "2026-11-23T12:40:12.705Z"
+      },
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+        "sourceManifest": "evidence/delivery/selected-build-manifest.json#source"
+      },
+      "evidence": [
+        "evidence/delivery/delivery-runtime-results.json",
+        "evidence/delivery/selected-build-manifest.json",
+        "evidence/delivery/package-release.txt",
+        "evidence/delivery/fresh-package-release.txt"
+      ]
+    },
+    {
+      "id": "S4-D03",
+      "engineeringTask": "A11",
+      "area": "Compiled frontend and API routing",
+      "method": "Rebuild and serve current site in an isolated local delivery check",
+      "action": "Serve current compiled frontend with the API; reload nested routes and request missing assets/API routes.",
+      "expected": "Correct page/assets/API are returned; nonexistent API/assets remain 404. This SQLite check is local delivery mode, not production PostgreSQL certification.",
+      "plannedEvidence": "Compiled-site hashes; routing assertions; runtime capture.",
+      "status": "PASS",
+      "actual": "Fresh build matches the repository build; compiled pages, nested routes, assets and API use one origin",
+      "executedAt": {
+        "runtimeFrom": "2026-11-23T12:38:36.802Z",
+        "runtimeThrough": "2026-11-23T12:40:12.705Z"
+      },
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+        "sourceManifest": "evidence/delivery/selected-build-manifest.json#source"
+      },
+      "evidence": [
+        "evidence/delivery/delivery-runtime-results.json",
+        "evidence/delivery/selected-build-manifest.json",
+        "evidence/delivery/package-release.txt",
+        "evidence/delivery/fresh-package-release.txt"
+      ]
+    },
+    {
+      "id": "S4-D04",
+      "engineeringTask": "A11",
+      "area": "Restart persistence",
+      "method": "Controlled stop/restart of disposable delivery instance",
+      "action": "Create product/upload, stop and restart with the same test database/upload directory.",
+      "expected": "Saved product and image survive the service restart.",
+      "plannedEvidence": "Before/after persisted values and uploaded-image HTTP checks.",
+      "status": "PASS",
+      "actual": "Development-to-compiled startup and a second compiled restart preserve product data, image bytes and private settings",
+      "executedAt": {
+        "runtimeFrom": "2026-11-23T12:38:36.802Z",
+        "runtimeThrough": "2026-11-23T12:40:12.705Z"
+      },
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+        "sourceManifest": "evidence/delivery/selected-build-manifest.json#source"
+      },
+      "evidence": [
+        "evidence/delivery/delivery-runtime-results.json",
+        "evidence/delivery/selected-build-manifest.json",
+        "evidence/delivery/package-release.txt",
+        "evidence/delivery/fresh-package-release.txt"
+      ]
+    },
+    {
+      "id": "S4-D05",
+      "engineeringTask": "A11",
+      "area": "Single-repository release/package compatibility",
+      "method": "Review, repair and validate current packaging path",
+      "action": "Resolve independent-checkout assumptions and manifest version handling for the current parent Git repository; package the selected source plus newly built site.",
+      "expected": "Packaging works with this repository layout; source fingerprints identify uncommitted snapshots honestly; archive contents match selected sources/build.",
+      "plannedEvidence": "Packaging execution and verified source/build manifests.",
+      "status": "PASS",
+      "actual": "Single-repository and Git-free export packaging both passed; source/build fingerprints and all ZIP files verified.",
+      "executedAt": {
+        "runtimeFrom": "2026-11-23T12:38:36.802Z",
+        "runtimeThrough": "2026-11-23T12:40:12.705Z"
+      },
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+        "sourceManifest": "evidence/delivery/selected-build-manifest.json#source"
+      },
+      "evidence": [
+        "evidence/delivery/delivery-runtime-results.json",
+        "evidence/delivery/selected-build-manifest.json",
+        "evidence/delivery/package-release.txt",
+        "evidence/delivery/fresh-package-release.txt"
+      ]
+    },
+    {
+      "id": "S4-E01",
+      "engineeringTask": "A12",
+      "area": "Evidence traceability",
+      "method": "Final material audit",
+      "action": "Consolidate current results, source hashes, actual dates, screenshots/captions and resolved/open findings.",
+      "expected": "Each release conclusion has matching evidence; reporting task counts remain separate from test-case counts.",
+      "plannedEvidence": "Final English records and evidence index.",
+      "status": "PASS",
+      "actual": "Current regression/delivery evidence, source fingerprints and 12 running images consolidated with verified local references.",
+      "executedAt": "2026-11-23T12:52:13.533027+00:00",
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c"
+      },
+      "evidence": [
+        "evidence/CONSOLIDATION-CHECKS.json",
+        "evidence/FILE-MANIFEST.json",
+        "../../../FINAL-MANIFEST.json"
+      ]
+    },
+    {
+      "id": "S4-E02",
+      "engineeringTask": "A12",
+      "area": "Final archive integrity and instructions",
+      "method": "ZIP/readme/link verification",
+      "action": "Create source + current compiled-site archive, inspect contents, verify hashes and reproduction instructions.",
+      "expected": "Archive is readable and matches manifest; private settings, dependencies, databases, test accounts and caches are excluded; local links resolve.",
+      "plannedEvidence": "Verified ZIP, checksum and startup guide.",
+      "status": "PASS",
+      "actual": "Final source/build archive and all file hashes verified; startup instructions included and runtime data excluded.",
+      "executedAt": "2026-11-23T12:52:13.533042+00:00",
+      "testedSource": {
+        "snapshotSha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c"
+      },
+      "evidence": [
+        "evidence/CONSOLIDATION-CHECKS.json",
+        "evidence/FILE-MANIFEST.json",
+        "../../../FINAL-MANIFEST.json"
+      ]
+    }
+  ],
+  "recordedAt": "2026-11-23T12:52:13.533045+00:00"
+}

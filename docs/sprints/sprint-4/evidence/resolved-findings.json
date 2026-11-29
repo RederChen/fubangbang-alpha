@@ -1,0 +1,37 @@
+{
+  "method": "Static inspection of selected source",
+  "findings": [
+    {
+      "id": "S4-F01",
+      "status": "RESOLVED",
+      "area": "scripts/package_delivery.py",
+      "basis": "Static source inspection; no release packaging attempted in Step 1.",
+      "finding": "Packaging requires app and backend to each be an independent Git top-level checkout. Both currently resolve to fubangbang-alpha, so the existing layout is rejected by the guard.",
+      "action": "Adapt the packaging/version check to the single repository and validate an archive from the selected snapshot; do not bypass source identity checks.",
+      "acceptanceCase": "S4-D05",
+      "sourceSha256": "290daa394fb9f13275805e53b7109acdc4ba7e921f6cb8bc3b3eefbc6eadee25",
+      "resolutionEvidence": [
+        "evidence/selected-build-manifest.json",
+        "evidence/package-release.txt",
+        "evidence/fresh-package-release.txt",
+        "evidence/delivery-unit-tests.xml"
+      ]
+    },
+    {
+      "id": "S4-F02",
+      "status": "RESOLVED",
+      "area": "scripts/build_release.js",
+      "basis": "Static source inspection; no release build attempted in Step 1.",
+      "finding": "The Git helper returns null when its requested directory differs from the Git top-level. In the current layout, app/backend commit fields therefore become unversioned.",
+      "action": "Record parent repository identity plus the actual selected source fingerprints; identify dirty snapshots explicitly and validate the build manifest.",
+      "acceptanceCase": "S4-D05",
+      "sourceSha256": "cd2b7fd168849de9015e1d54c2d1ffdfe7360f431891be3946ad08f654a53af9",
+      "resolutionEvidence": [
+        "evidence/selected-build-manifest.json",
+        "evidence/package-release.txt",
+        "evidence/fresh-package-release.txt",
+        "evidence/delivery-unit-tests.xml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "startedAt": "2026-11-23T12:23:17.288Z",
+  "status": "PASS",
+  "suites": [
+    {
+      "id": "module-suite",
+      "startedAt": "2026-11-23T12:23:17.627Z",
+      "finishedAt": "2026-11-23T12:23:17.988Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "module-suite.txt"
+    },
+    {
+      "id": "deployment-entry",
+      "startedAt": "2026-11-23T12:23:17.576Z",
+      "finishedAt": "2026-11-23T12:23:19.039Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "deployment-entry.txt"
+    },
+    {
+      "id": "frontend-typecheck",
+      "startedAt": "2026-11-23T12:23:17.584Z",
+      "finishedAt": "2026-11-23T12:23:21.093Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "frontend-typecheck.txt"
+    },
+    {
+      "id": "title-suite",
+      "startedAt": "2026-11-23T12:23:17.595Z",
+      "finishedAt": "2026-11-23T12:23:35.892Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "title-suite.txt"
+    },
+    {
+      "id": "cover-suite",
+      "startedAt": "2026-11-23T12:23:17.613Z",
+      "finishedAt": "2026-11-23T12:23:36.130Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "cover-suite.txt"
+    },
+    {
+      "id": "backend",
+      "startedAt": "2026-11-23T12:23:17.395Z",
+      "finishedAt": "2026-11-23T12:24:04.587Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "backend.txt"
+    },
+    {
+      "id": "full-browser",
+      "startedAt": "2026-11-23T12:23:17.633Z",
+      "finishedAt": "2026-11-23T12:24:41.745Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "full-browser.txt"
+    },
+    {
+      "id": "frontend-build",
+      "startedAt": "2026-11-23T12:24:41.745Z",
+      "finishedAt": "2026-11-23T12:24:43.810Z",
+      "exitCode": 0,
+      "status": "PASS",
+      "log": "frontend-build.txt"
+    }
+  ],
+  "finishedAt": "2026-11-23T12:24:43.810Z"
+}

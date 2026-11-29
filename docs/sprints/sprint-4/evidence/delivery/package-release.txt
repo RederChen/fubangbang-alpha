@@ -1,0 +1,5 @@
+> fubangbang-frontend@1.0.0 package:release
+> python scripts/package_delivery.py
+
+Delivery ZIP created: <verification-workspace>\outputs\Sprint4_Delivery\build\CampusLink-release-20261123T123632571Z.zip
+Verified 271 files; SHA-256: fb2594ebb246b2621c742847f37494a71e3d66c5ec2a954f90676724466e4f4c

@@ -9,6 +9,7 @@
     "start:postgres": "node scripts/start_local.js --postgres",
     "build:release": "node scripts/build_release.js",
     "start:release": "node scripts/start_release.js",
+    "start:delivery": "node scripts/start_delivery.js",
     "package:release": "python scripts/package_delivery.py",
     "setup:postgres": "node scripts/postgres_cli.js setup",
     "postgres:status": "node scripts/postgres_cli.js status",

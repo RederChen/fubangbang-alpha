@@ -4,24 +4,35 @@ Campus second-hand trading and information-sharing platform for EE308FZ Software
 
 ## Start Here
 
-1. [Application source and startup](source/README.md).
-2. [Sprint 1 verification records](docs/sprints/sprint-1/README.md).
-3. [Sprint 2 title validation and verification](docs/sprints/sprint-2/README.md).
-4. [Sprint 3 cover extraction and verification](docs/sprints/sprint-3/README.md).
-5. [Sprint 3 running screenshots](docs/sprints/sprint-3/SCREENSHOTS.md).
+1. [Install, rebuild and run the final application](source/README.md).
+2. [Sprint 4 final implementation and verification](docs/sprints/sprint-4/README.md).
+3. [Sprint 4 running images](docs/sprints/sprint-4/SCREENSHOTS.md).
+4. Earlier records: [Sprint 1](docs/sprints/sprint-1/README.md), [Sprint 2](docs/sprints/sprint-2/README.md), [Sprint 3](docs/sprints/sprint-3/README.md).
+
+## Final Engineering Progress
+
+| Sprint | Accepted engineering tasks |
+| --- | --- |
+| Sprint 1 | A01–A04: baseline, automated checks, core-flow acceptance and investigation |
+| Sprint 2 | A05–A07: shared title rule, implementation and regression |
+| Sprint 3 | A08–A09: cover extraction and affected-flow verification |
+| Sprint 4 | A10–A12: final regression, delivery verification and evidence consolidation |
+
+**Sprint 4: 3/3. Alpha engineering plan: 12/12.** Reporting activities are outside this engineering count.
+
+Sprint 4 records 28 accepted groups: 21 final-regression, five delivery and two consolidation groups. Backend regression was 158 passed and three PostgreSQL-only skips. The fresh installation passed 12 integrity and four deployment-entry checks, and 16 full-browser scenario groups on the compiled application.
 
 ## Directory Layout
 
 ```text
-source/CampusLink/           Vue frontend, FastAPI backend, startup scripts and tests
-docs/sprints/sprint-1/       Original baseline verification records
-docs/sprints/sprint-2/       Title implementation and regression records
-docs/sprints/sprint-3/       Cover extraction, verification and running images
-submission/                 Existing submission materials
+source/CampusLink/           Current frontend, backend, delivery scripts and tests
+docs/sprints/sprint-1/       Preserved baseline records
+docs/sprints/sprint-2/       Preserved title-validation records
+docs/sprints/sprint-3/       Preserved cover-refactoring records
+docs/sprints/sprint-4/       Final records, evidence and twelve running images
+submission/                 Existing coursework materials
 ```
 
-Sprint 3 extracts cover handling into `src/composables/useProductCover.ts`. Types/build, 10 module checks, 14 focused cover browser checks, 15 title checks and 16 existing full-browser scenario groups passed. Backend results are 158 passed and 3 PostgreSQL-only cases skipped. See the Sprint 3 records for detailed evidence and source fingerprints.
+The independent application ZIP verified for Sprint 4 contains 207 selected source files and 61 compiled files. This repository maintains the application source and the sprint records. After cloning or updating, build the current source with `npm run build:release` before `npm run start:delivery`; historical packaged releases retain their original contents.
 
-The snapshot is based on Sprint 2 commit `38912740e22f20d3b4e718bff6ef814c08050da2`, with the tested Sprint 3 source changes applied. Local execution occurred November 23, 2026; the planned Sprint 3 period is November 25–26.
-
-Historical Sprint 1/2 records and original packaged releases retain their original contents. The original root manifests describe the initial import; the Sprint 3 manifest covers its final record directory. Build current source to run the updated application.
+Local execution/consolidation occurred November 23, 2026; the planned Sprint 4 reporting period is November 27–28. Original evidence timestamps and source fingerprints remain intact. Each sprint directory has its own file manifest; historical root manifests describe the initial import. The complete frozen archive and its root FINAL-MANIFEST.json are separate delivery artifacts.

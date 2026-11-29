@@ -1,51 +1,53 @@
-"""Create a source + compiled-site handoff. No databases, secrets or caches."""
-from pathlib import Path
+"""Package matching source + compiled site from a monorepo or source export."""
 import hashlib
 import json
-import subprocess
 import sys
 import zipfile
 
-ROOT = Path(__file__).resolve().parent.parent
-
-
-def git(folder, *args):
-    return subprocess.check_output(['git', *args], cwd=folder).decode('utf-8')
+from delivery_source import ROOT, EXPORT_MANIFEST, file_hash, safe_path, selected_release, verify_release
 
 
 def main():
-    for folder in [ROOT, ROOT / 'backend']:
-        if Path(git(folder, 'rev-parse', '--show-toplevel').strip()).resolve() != folder.resolve():
-            raise RuntimeError('Packaging requires independent Git checkouts, not an inherited parent repository')
-        if git(folder, 'status', '--porcelain').strip():
-            raise RuntimeError('Commit both repositories before packaging a release')
-    latest = json.loads((ROOT / '.releases/latest.json').read_text(encoding='utf-8'))
-    release = (ROOT / '.releases' / latest['directory']).resolve()
-    release.relative_to(ROOT / '.releases')
-    manifest = json.loads((release / 'manifest.json').read_text(encoding='utf-8'))
-    if manifest['source_dirty']:
-        raise RuntimeError('Rebuild the release from clean committed sources before packaging')
-    if manifest['frontend_commit'] != git(ROOT, 'rev-parse', 'HEAD').strip() or manifest['backend_commit'] != git(ROOT / 'backend', 'rev-parse', 'HEAD').strip():
-        raise RuntimeError('Release commits do not match the current source')
-    output = release.parent / f'CampusLink-{latest["directory"]}.zip'
+    release = selected_release()
+    manifest = verify_release(release)
+    source = manifest['source']
+    output = release.parent / f'CampusLink-{release.name}.zip'
+    expected = {}
     with zipfile.ZipFile(output, 'x', compression=zipfile.ZIP_DEFLATED) as archive:
-        for repository, prefix in [(ROOT, ''), (ROOT / 'backend', 'backend/')]:
-            for name in git(repository, 'ls-files', '-z').split('\0'):
-                if not name: continue
-                if Path(name).name.startswith('.env') and Path(name).name != '.env.example':
-                    raise RuntimeError('Refusing to package a tracked private environment file')
-                source = repository / name
-                if source.is_symlink(): raise RuntimeError('Refusing to package a source symlink')
-                archive.write(source, prefix + name)
-        archive.write(ROOT / '.releases/latest.json', '.releases/latest.json')
-        for file in release.rglob('*'):
-            if file.is_file(): archive.write(file, file.relative_to(ROOT).as_posix())
-    with output.open('rb') as source: checksum = hashlib.file_digest(source, 'sha256').hexdigest()
+        for name, checksum in source['files'].items():
+            data = safe_path(ROOT, name).read_bytes()
+            if hashlib.sha256(data).hexdigest() != checksum:
+                raise RuntimeError('Source changed while packaging; rebuild before packaging')
+            archive.writestr(name, data)
+            expected[name] = checksum
+        export = (json.dumps(source, indent=2, ensure_ascii=True) + '\n').encode()
+        archive.writestr(EXPORT_MANIFEST, export)
+        expected[EXPORT_MANIFEST] = hashlib.sha256(export).hexdigest()
+        latest = (json.dumps({'directory': release.name}, indent=2) + '\n').encode()
+        archive.writestr('.releases/latest.json', latest)
+        expected['.releases/latest.json'] = hashlib.sha256(latest).hexdigest()
+        build_files = {**manifest['files'], 'manifest.json': file_hash(release / 'manifest.json')}
+        for name, checksum in build_files.items():
+            data = safe_path(release, name).read_bytes()
+            if hashlib.sha256(data).hexdigest() != checksum:
+                raise RuntimeError('Build changed while packaging')
+            target = f'.releases/{release.name}/{name}'
+            archive.writestr(target, data)
+            expected[target] = checksum
+    verify_release(release)
+    with zipfile.ZipFile(output) as archive:
+        if archive.testzip() is not None or set(archive.namelist()) != set(expected):
+            raise RuntimeError('Delivery ZIP verification failed')
+        for name, checksum in expected.items():
+            if hashlib.sha256(archive.read(name)).hexdigest() != checksum:
+                raise RuntimeError('Delivery ZIP content does not match its manifest')
+    checksum = file_hash(output)
     output.with_suffix('.zip.sha256').write_text(f'{checksum}  {output.name}\n', encoding='utf-8')
-    print(f'Delivery ZIP created: .releases/{output.name}')
+    print(f'Delivery ZIP created: {output}')
+    print(f'Verified {len(expected)} files; SHA-256: {checksum}')
 
 
 if __name__ == '__main__':
     try: main()
-    except RuntimeError as error:
+    except (RuntimeError, KeyError, OSError, ValueError, zipfile.BadZipFile) as error:
         print(str(error), file=sys.stderr); sys.exit(1)

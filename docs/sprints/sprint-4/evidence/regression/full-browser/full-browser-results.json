@@ -1,0 +1,43 @@
+{
+  "startedAt": "2026-11-23T12:23:21.582Z",
+  "method": "Existing full browser assertions with local evidence capture and an added fresh-seller-session persistence assertion",
+  "status": "PASS",
+  "screenshots": [
+    {
+      "file": "01-restored-draft.png",
+      "caption": "The saved product draft restores its title, price and uploaded cover after reload.",
+      "route": "/publish"
+    },
+    {
+      "file": "02-published-product.png",
+      "caption": "Product title, cover and CNY 25.50 price persist after publication and refresh.",
+      "route": "/product/1"
+    },
+    {
+      "file": "03-product-after-new-login.png",
+      "caption": "A fresh seller browser session retrieves the same saved title, price and cover.",
+      "route": "/product/1"
+    },
+    {
+      "file": "04-seller-completed-trade.png",
+      "caption": "Seller sees the completed transaction.",
+      "route": "/transactions"
+    },
+    {
+      "file": "05-buyer-completed-trade.png",
+      "caption": "Buyer sees the same completed transaction after refresh.",
+      "route": "/transactions"
+    }
+  ],
+  "additionalChecks": [
+    {
+      "id": "FRESH-SELLER-PERSISTENCE",
+      "status": "PASS",
+      "title": "联调教材 1795436601582",
+      "price": 25.5,
+      "coverMatches": true
+    }
+  ],
+  "finishedAt": "2026-11-23T12:24:41.159Z",
+  "pageErrors": []
+}

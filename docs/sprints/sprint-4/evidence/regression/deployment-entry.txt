@@ -1,0 +1,10 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-8.4.2, pluggy-1.7.0
+rootdir: <repository-root>\source\CampusLink
+plugins: anyio-4.16.0
+collected 4 items
+
+deploy\test_start.py ....                                                [100%]
+
+- generated xml file: <verification-workspace>\outputs\Sprint4_Regression\evidence\deployment-tests.xml -
+============================== 4 passed in 0.42s ==============================

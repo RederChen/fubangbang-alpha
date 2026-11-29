@@ -1,0 +1,54 @@
+> fubangbang-frontend@1.0.0 build:release
+> node scripts/build_release.js
+
+vite v6.4.4 building for production...
+transforming...
+✓ 127 modules transformed.
+rendering chunks...
+computing gzip size...
+.releases/release-20261123T123708010Z/site/index.html                                  0.86 kB │ gzip:  0.51 kB
+.releases/release-20261123T123708010Z/site/assets/PostEditor-kbdTdH2Y.css              0.07 kB │ gzip:  0.09 kB
+.releases/release-20261123T123708010Z/site/assets/Transactions-xg1YkHWo.css            0.18 kB │ gzip:  0.14 kB
+.releases/release-20261123T123708010Z/site/assets/RequestState-VauDjL7Z.css            0.41 kB │ gzip:  0.23 kB
+.releases/release-20261123T123708010Z/site/assets/AppDialog-Cc3piVko.css               0.61 kB │ gzip:  0.33 kB
+.releases/release-20261123T123708010Z/site/assets/Notifications-vEfW2Bmf.css           0.73 kB │ gzip:  0.33 kB
+.releases/release-20261123T123708010Z/site/assets/LikeButton-C1hoGJsm.css              0.76 kB │ gzip:  0.35 kB
+.releases/release-20261123T123708010Z/site/assets/ForumPostCard-hxxq1oO5.css           2.34 kB │ gzip:  0.87 kB
+.releases/release-20261123T123708010Z/site/assets/ProductCard-DQt-8R_R.css             2.37 kB │ gzip:  0.91 kB
+.releases/release-20261123T123708010Z/site/assets/Profile-4OaJl3Uo.css                 3.32 kB │ gzip:  1.04 kB
+.releases/release-20261123T123708010Z/site/assets/IdleMarket-DhIsDA5s.css              3.58 kB │ gzip:  1.17 kB
+.releases/release-20261123T123708010Z/site/assets/forum-BrZ6cmV9.css                   3.64 kB │ gzip:  0.86 kB
+.releases/release-20261123T123708010Z/site/assets/ProductDetail-C4n2-0E3.css           5.90 kB │ gzip:  1.57 kB
+.releases/release-20261123T123708010Z/site/assets/Login-Spg_BtfZ.css                   6.02 kB │ gzip:  1.67 kB
+.releases/release-20261123T123708010Z/site/assets/Register-BbzVtGoj.css                6.38 kB │ gzip:  1.72 kB
+.releases/release-20261123T123708010Z/site/assets/index-BDCLbSPW.css                   9.76 kB │ gzip:  2.88 kB
+.releases/release-20261123T123708010Z/site/assets/Publish-BiRECcIo.css                10.40 kB │ gzip:  2.35 kB
+.releases/release-20261123T123708010Z/site/assets/Home-DJQJXUC9.css                   10.66 kB │ gzip:  2.60 kB
+.releases/release-20261123T123708010Z/site/assets/logo_fubangbang_clean-BNBqK5WB.js    0.11 kB │ gzip:  0.10 kB
+.releases/release-20261123T123708010Z/site/assets/RequestState-CLXDJQvb.js             0.57 kB │ gzip:  0.45 kB
+.releases/release-20261123T123708010Z/site/assets/trade-D6yTEeqY.js                    0.77 kB │ gzip:  0.41 kB
+.releases/release-20261123T123708010Z/site/assets/AppDialog-BIoXBWLL.js                0.92 kB │ gzip:  0.61 kB
+.releases/release-20261123T123708010Z/site/assets/product-DmNsS4pf.js                  1.20 kB │ gzip:  0.64 kB
+.releases/release-20261123T123708010Z/site/assets/forum-D1FcDVTK.js                    1.22 kB │ gzip:  0.59 kB
+.releases/release-20261123T123708010Z/site/assets/ProductCard-Ds7meJ24.js              1.54 kB │ gzip:  0.83 kB
+.releases/release-20261123T123708010Z/site/assets/Favorites-D5D3OIum.js                1.59 kB │ gzip:  0.93 kB
+.releases/release-20261123T123708010Z/site/assets/ForumPostCard-DPxUT_9i.js            1.61 kB │ gzip:  0.83 kB
+.releases/release-20261123T123708010Z/site/assets/LikeButton-ET7kDmxV.js               1.68 kB │ gzip:  1.01 kB
+.releases/release-20261123T123708010Z/site/assets/AccountSettings-DAViaagL.js          2.21 kB │ gzip:  1.15 kB
+.releases/release-20261123T123708010Z/site/assets/MyProducts-Dh3qON0q.js               2.80 kB │ gzip:  1.42 kB
+.releases/release-20261123T123708010Z/site/assets/Transactions-B5RR_BX_.js             3.61 kB │ gzip:  1.80 kB
+.releases/release-20261123T123708010Z/site/assets/ForumList-DXim6Sh-.js                3.81 kB │ gzip:  1.95 kB
+.releases/release-20261123T123708010Z/site/assets/Notifications-o49ppbkH.js            3.90 kB │ gzip:  1.90 kB
+.releases/release-20261123T123708010Z/site/assets/IdleMarket-BCiAqpG6.js               3.93 kB │ gzip:  2.07 kB
+.releases/release-20261123T123708010Z/site/assets/PostEditor-O-M6QWd9.js               5.44 kB │ gzip:  2.63 kB
+.releases/release-20261123T123708010Z/site/assets/Profile-BmjVMooI.js                  7.33 kB │ gzip:  2.37 kB
+.releases/release-20261123T123708010Z/site/assets/Login-DMjiRYHI.js                    7.45 kB │ gzip:  3.22 kB
+.releases/release-20261123T123708010Z/site/assets/PostDetail-IKWTZm6-.js               7.55 kB │ gzip:  3.14 kB
+.releases/release-20261123T123708010Z/site/assets/Register-DmsrcjQr.js                 9.27 kB │ gzip:  3.36 kB
+.releases/release-20261123T123708010Z/site/assets/ProductDetail-BwZ81-Cn.js            9.43 kB │ gzip:  3.98 kB
+.releases/release-20261123T123708010Z/site/assets/Home-63som_Xc.js                    13.82 kB │ gzip:  4.84 kB
+.releases/release-20261123T123708010Z/site/assets/Publish-CFr9b0Ah.js                 14.66 kB │ gzip:  5.98 kB
+.releases/release-20261123T123708010Z/site/assets/index-B7fXcbtH.js                  127.34 kB │ gzip: 49.49 kB
+✓ built in 1.42s
+Release built: <verification-workspace>\work\sprint4-delivery-reproduction-1795437037\.releases\release-20261123T123708010Z
+Source snapshot: aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c (includes uncommitted source)

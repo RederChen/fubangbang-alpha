@@ -1,0 +1,32 @@
+> fubangbang-frontend@1.0.0 start:delivery
+> node scripts/start_delivery.js
+
+INFO:     Started server process [42580]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50611 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50612 - "GET /api/products/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50611 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62470 - "GET /product/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60750 - "GET /api/health HTTP/1.1" 200 OK
+Local compiled delivery + SQLite: http://127.0.0.1:8080/ (Ctrl+C stops the service)
+INFO:     127.0.0.1:60749 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62470 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62470 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60749 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62470 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58669 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49226 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63677 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57254 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60749 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62470 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58669 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49226 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63677 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63677 - "GET /api/products/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63677 - "GET /api/products/1/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63677 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58669 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49226 - "GET /api/products/1/like HTTP/1.1" 200 OK

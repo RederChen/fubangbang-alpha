@@ -1,0 +1,1250 @@
+{
+  "purpose": "Connect the 207 originally tested standalone-export source files to this Git submission.",
+  "original_source_snapshot_sha256": "aaeae59792448dc8168b30f1ce511f3e50e068de226780926ef5e2b92295ee5c",
+  "original_parent_commit": "38912740e22f20d3b4e718bff6ef814c08050da2",
+  "normalization": "CRLF to LF only where required by Git; source tokens and original test results remain unchanged.",
+  "files": [
+    {
+      "path": "source/CampusLink/.dockerignore",
+      "tested_original_sha256": "e1cca40b3ddf656334279a32296ef2e265623fc78d62b1974a1aa66de3bab7d6",
+      "git_source_sha256": "e1cca40b3ddf656334279a32296ef2e265623fc78d62b1974a1aa66de3bab7d6",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/.env.example",
+      "tested_original_sha256": "dfeddf6331b192ab888314f7af0f78f64d47d22b8714cc4dacbcb134fabfda5b",
+      "git_source_sha256": "dfeddf6331b192ab888314f7af0f78f64d47d22b8714cc4dacbcb134fabfda5b",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/.gitignore",
+      "tested_original_sha256": "fe3081b90d62797b5f57ed9fb845d0930bc5d4b3771b77efab1d880c4bdc60df",
+      "git_source_sha256": "743721532e7da684be378fad484a8d1aac0a2e01528cc67016baf8638afb24d2",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/00-\u4f7f\u7528\u8bf4\u660e\u4e0e\u542f\u52a8\u6307\u5357.txt",
+      "tested_original_sha256": "ded4f133520dd7336f56af63e5e3fbaaf932c648d40275195abb0042452a1598",
+      "git_source_sha256": "6a0d9abb25b9451d2ddb8ab5a59697f66485eeaf23e534b32723dfb45718a42e",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/DELIVERY.md",
+      "tested_original_sha256": "e01363b0f68232720039ae25b201ad985f6f006838f732e027c019e06c81a0b4",
+      "git_source_sha256": "e01363b0f68232720039ae25b201ad985f6f006838f732e027c019e06c81a0b4",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/README.md",
+      "tested_original_sha256": "d6c32639c5b866375a55eaed08e2db05714ce5d99da942e48aed5afb70db99bb",
+      "git_source_sha256": "484d8ebf4aa14489a8ff5abe278e47c229e1809f1f96d296369b662e908cf0e1",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/UI_HANDOFF.md",
+      "tested_original_sha256": "be5220c0d2df030d5a59380ba6384ebca72b0870171147ba5f386a51dc2fa66d",
+      "git_source_sha256": "be5220c0d2df030d5a59380ba6384ebca72b0870171147ba5f386a51dc2fa66d",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/UI\u4e0e\u524d\u7aef\u7b2c\u4e8c\u6b21\u6c47\u62a5\u5ba2\u89c2\u6280\u672f\u62a5\u544a.md",
+      "tested_original_sha256": "1ea8b5a56b83ecfafaec77e062bf6e880a98ef7b712747bb498c7265b0974c11",
+      "git_source_sha256": "f8ff921f6f83d9dbe86e7fa9817ffb23ee633d909c2d35d11b49858a70f67a5e",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/.dockerignore",
+      "tested_original_sha256": "8c1420ce2063e9279b836eeb76eacf4b735476fdd013aab17d273af4d3e85c10",
+      "git_source_sha256": "8c1420ce2063e9279b836eeb76eacf4b735476fdd013aab17d273af4d3e85c10",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/.env.example",
+      "tested_original_sha256": "6c19c621b85361fce999e01dbdff3b0ed6add8901d9a665a1e1f87d58a1bf2e0",
+      "git_source_sha256": "52c8601faa602b5970ab5c07b4a57cda54a85bba68fc4e362ac02ede63ddb0c1",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/.gitignore",
+      "tested_original_sha256": "dcd9570fa7f2003c589350026842e555b9ea4404b8ad65ee6e780290374f2fe0",
+      "git_source_sha256": "af2b780bc54b4259095992247e3cf9babd0578d64524bfcb972b3dec1f8837a1",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/Dockerfile",
+      "tested_original_sha256": "31f4cf397f2d414f07135c7c9454c02c1c6f4d35268a933e0748313a17d7f591",
+      "git_source_sha256": "526b5d7a3dbcf5c7c00c060b1b402ac139a92fc99c038c916e8932319dc37a89",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/README.md",
+      "tested_original_sha256": "af482dc77f7fdf20714fac4fddcb84457eabbac94186c15682a82b428118a0b4",
+      "git_source_sha256": "3af585b661acfac8b7592880a32acf397c02948d0ff4077ece7e9337fd923b21",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/docker-compose.yml",
+      "tested_original_sha256": "25d7d125127fd677cca20a197b3c55bc744b9cd1cc8d3d41e9dd7fd23a5077a4",
+      "git_source_sha256": "d02f9915b8e643a402523c59d3be93b22d22a7588468bb7d024a68994981ae5d",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/docs/API.md",
+      "tested_original_sha256": "415eb1086b7adb9536970f80d93d015be03e56e10abeeb0a9a18f038d219d3a9",
+      "git_source_sha256": "4177b7536b7af6951d0f8674d1b2e0e95d985fe0df8fc5700cc10caf0853c846",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/pyproject.toml",
+      "tested_original_sha256": "c8cd196d237a5b982d061a011845aa58cb8e427692f4e9d89670f76b714c2b38",
+      "git_source_sha256": "cded98fde5223a3f1e0e09aa96da5a12c6d72f2180a5793068f8d168c4dbab49",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/requirements.lock.txt",
+      "tested_original_sha256": "747cf3b3fd9a2c194836fac82b9569de3197309e8499e50a483b590bc3a5988e",
+      "git_source_sha256": "7f7a4ed2aad84911788cfb0225a9e823d2091765d22dc37c3a1e83a1ff468077",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/requirements.txt",
+      "tested_original_sha256": "955353cc69fbb20af354cc9fe664b35ebd07118e45fa47fb25c3a5c6e1d7258e",
+      "git_source_sha256": "a51c74e1394ead752309975830381c549c61dd0199a6e47f4941cea55a8c5e69",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/run.py",
+      "tested_original_sha256": "01f2795837d97eb558177e0f0bc1770e3c8373665398d6f36af4a700c3dd4dd6",
+      "git_source_sha256": "d1edac6b602551fc032fc0a84d770c02c1ff73a4622d8e368d9209b6560c36ee",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/__init__.py",
+      "tested_original_sha256": "72769eb3400bd7dce4c17fb1b5d21ce8e7f23a9abb40f2336f10edfc8bc8b801",
+      "git_source_sha256": "05d652b9f13d80f780044767156863f40be49a899aca8abc19b16b403c478123",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/config/__init__.py",
+      "tested_original_sha256": "f27de0735f50dd735e03e53642e3f3626670f1b5af469679f58326a646bb72df",
+      "git_source_sha256": "a44be69307704f1eb07b49b6d381404f4dd59e04eaee00a56738bf2aa1d8dd1a",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/config/settings.py",
+      "tested_original_sha256": "62fcfcb06478f210e16186bbd9c628f9a8cd38b62d146cf5108773f5371fc6ea",
+      "git_source_sha256": "c7bf362a0a910b50c36fe222f80637981aa1e7fcbfa1fc64f12ef78556925801",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/core/__init__.py",
+      "tested_original_sha256": "d024a0580182abf2cf5ca46c1de7b06496d6b186ebb5f13eee19519f1aecde8e",
+      "git_source_sha256": "027044b7e2e4e7cca75cd074dd7987f800197b9b65d0c9bd2e8b4b6d853f8748",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/core/exceptions.py",
+      "tested_original_sha256": "8987f2009f072effb4884d27b493e1507117e2836548870749b2564074d19c90",
+      "git_source_sha256": "0b6f3c9d35a5a421b9b7ec638c9a714481669c3fb9daf0ff4b60061b486e37a0",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/core/security.py",
+      "tested_original_sha256": "8c0f9bf28a99337809bd052ef586c6aee337161b15a1ce4a373cc94e4b34a194",
+      "git_source_sha256": "2ec2d7b3b6ccab5733270bf180ebd0199fd74f6998fc57bb04ac06a2ed00432c",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/database/__init__.py",
+      "tested_original_sha256": "2626ac9d05b50426a5a79328cba8592aa5ed6e978af423dc92223a405eeea748",
+      "git_source_sha256": "3f7465c1f92978545c9c492f2fa49df75b5917424881394ccefa117e187cabbb",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/database/base.py",
+      "tested_original_sha256": "8717de9d3773f9bd7eb4f80621bb128cb77400e3d45100ccfa748c8dadb4e9b2",
+      "git_source_sha256": "aabc54eaacf780c265ec100eb22c1e3e7d32cf18467253feb4e6797d762d4bde",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/database/init_db.py",
+      "tested_original_sha256": "4836202dcf99141fc4a55c6ac10aff9bee95f297b93022785bf0152310d128ba",
+      "git_source_sha256": "7358cf0d452955719b529b6bedd3153daf066d3e71703654c8e3730c45adaaec",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/database/session.py",
+      "tested_original_sha256": "ad01d15c178974a400fb3cba08a047bee3c51d4b8b50eadbff69cf2c9d9af636",
+      "git_source_sha256": "d06de8a3b29ba9006b05354017e9f4cae4904609001e1b51ac33585702ab06a2",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/dependencies/__init__.py",
+      "tested_original_sha256": "52f69a5843f5592692d298c43ebaed89cff5e0ea5b620bafda2ca347e08318a0",
+      "git_source_sha256": "fffe75dff47c3eb6735d331ed9081f44571102b5dd37464df4779de80acc68d3",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/dependencies/auth.py",
+      "tested_original_sha256": "f0812ca704c9511fdd9c99f6efec8ede7329507b281245671161c10049605e52",
+      "git_source_sha256": "0322c2d80092247d4f1cd4aa077984d6695307be3245db6e9a74777feceb4e61",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/frontend.py",
+      "tested_original_sha256": "7432479380e3fbc691d96a9cc3baca62a0d65c2a581bf4f99897135a06f23e19",
+      "git_source_sha256": "7432479380e3fbc691d96a9cc3baca62a0d65c2a581bf4f99897135a06f23e19",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/main.py",
+      "tested_original_sha256": "09d7936d79e8d593a6f6a65d1f81b1af5f7d88c9a0a05529bf776c1677074370",
+      "git_source_sha256": "5a2d839cdaed19b6b02b93416a7c7ab71712f686298d34c3300a38224ef7bf8b",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/__init__.py",
+      "tested_original_sha256": "73006f44ecf4848727b375c25259fcd8d46dc80447e79851c8663d243d9d5827",
+      "git_source_sha256": "5a8d317f1c08b319cef3c38606429b30bf9bc5d1f2431d56c87e8ad3bca64828",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/activity.py",
+      "tested_original_sha256": "220b469eb05625708d7497647cb697d6eee15e7af2809fe83befe775e12fc0e8",
+      "git_source_sha256": "220b469eb05625708d7497647cb697d6eee15e7af2809fe83befe775e12fc0e8",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/favorite.py",
+      "tested_original_sha256": "408446602507e4a3ffbaddabfc42bd8f7fc7883c08612f8ec2b6489d843b03ca",
+      "git_source_sha256": "32bdeb9aa5321a13174b1fb6d6a92d94e03bd249b295f6c560e6f4166572cf0d",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/forum.py",
+      "tested_original_sha256": "6741007a9219627b3a910b232ccadd2ec2ea9f9d54785ad1402df716d06c41cd",
+      "git_source_sha256": "6741007a9219627b3a910b232ccadd2ec2ea9f9d54785ad1402df716d06c41cd",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/product.py",
+      "tested_original_sha256": "d95c4b61b1643e0dd108c62a12efb0de4fc6ab3aa494c2130b940c41d6ce21aa",
+      "git_source_sha256": "f88be653445b46c3cc47de0dabe972bbe4a525fb4611f974fef086efec19b098",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/transaction.py",
+      "tested_original_sha256": "ba532abccd5db42e506e61de6ffa1e14703bb8668b681422b6e8d7f585a14d56",
+      "git_source_sha256": "7ab9ce0617b935280a8fcb8e6ba1c0a09bc8d5f36f9f390fcc7ec947b79fe770",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/models/user.py",
+      "tested_original_sha256": "8dd27df219b264f17690ad7564e4604af5348b5e365348ce92d5e00adb925a0e",
+      "git_source_sha256": "3fa5ad993c21caf76401a9a70d5e8d5df167380e9cf8b0b664939435936ec68c",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/__init__.py",
+      "tested_original_sha256": "c352d2fa3821dce8ef95dbfc8ec020df66cfbd72b6dfec507be0c79d22ebab4a",
+      "git_source_sha256": "6f640b1120aea81cd00d47781fa72c82adfbb4009cfc5ba0989fcc7ae9098a6f",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/activity.py",
+      "tested_original_sha256": "6771da15610e523de7ec23df8104c11e1fc93e1f81f75995e10e20e288ccc0b1",
+      "git_source_sha256": "6771da15610e523de7ec23df8104c11e1fc93e1f81f75995e10e20e288ccc0b1",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/auth.py",
+      "tested_original_sha256": "b5a90585d5b3eef8499f9b289649a05b661bbab251308852e3e86211519fa4d9",
+      "git_source_sha256": "92b6acec90890f376818f38525c23536a5f6fb8246f45717d9a4e9a0cf7684b1",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/favorites.py",
+      "tested_original_sha256": "27361e81138baf529aab6d5f5343da02ed8a447ee8af945066c812b7ecde4a45",
+      "git_source_sha256": "7bc4db0a003e60f92e308d8612c6d6b1650af7e7751836d8d5ab6b565138a835",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/forum.py",
+      "tested_original_sha256": "7ba98f163d7c331f5d864f0c9f7a12522401da1c6501c661e6f00bc3d164ac4d",
+      "git_source_sha256": "7ba98f163d7c331f5d864f0c9f7a12522401da1c6501c661e6f00bc3d164ac4d",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/health.py",
+      "tested_original_sha256": "f349394c5796f4299ae4ba7b8fa891b22d9c23661ee41353f152fda5acc35ae6",
+      "git_source_sha256": "d03fe5969592d9a474426771d0001d825db65ccce94154fbf4ef44fc7a9b979a",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/products.py",
+      "tested_original_sha256": "3cd52c599bbe0162c5c71491ac2f30b56e61ffc278c2ceb76f7c37bea91ccfc3",
+      "git_source_sha256": "7a4a0b70ac18bffd291a1466de75ae705c3b5d9e2d7face229e331a20b15e2b5",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/transactions.py",
+      "tested_original_sha256": "0f55c3f4ee559be2fa6a37537018bdcacf10158a49a180d7cf9322aa18aa3005",
+      "git_source_sha256": "249099f1b4c17e673434934c502d88ed0edb95f975af613b352037173dcbdcb1",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/uploads.py",
+      "tested_original_sha256": "8382e69a51dc0aa0c25a3900de7038df1db6c1032f41a914f6dbcb1454f55bc3",
+      "git_source_sha256": "8382e69a51dc0aa0c25a3900de7038df1db6c1032f41a914f6dbcb1454f55bc3",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/routers/users.py",
+      "tested_original_sha256": "c8f5a683885dbd191d42b8a49c571d57b69075737faac5d6ad091c4d0de63fbd",
+      "git_source_sha256": "3a91fdfd6c8237b8067e4eeebc3d16f578a44c0edde81f5d536fe776b7fc543a",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/__init__.py",
+      "tested_original_sha256": "4c28c831837375241be733a4870311a273d5c3e86291392da945f6661edfc6f3",
+      "git_source_sha256": "f58f3210bcc09449e1d6a6a440e5799add9209357d3917ad619a1b561001c92a",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/activity.py",
+      "tested_original_sha256": "bb5df8b433f615692f801a043522fe344cfeea71b6f93e844545e2b36d25b16c",
+      "git_source_sha256": "bb5df8b433f615692f801a043522fe344cfeea71b6f93e844545e2b36d25b16c",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/auth.py",
+      "tested_original_sha256": "81b2605aad7f2bb6a2d731acb9e69d4b2d424f3d7299cdc35f024d3c35ac2892",
+      "git_source_sha256": "63512d41a4c3e8c14bd362e8412d7663bcb8496aa69ee62c72fcc6a04e45538c",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/common.py",
+      "tested_original_sha256": "7abd9fc301943512848cfb7fcfee614e96e6bda26f7183cd9eed7e9c160b877d",
+      "git_source_sha256": "a7a07a3044255e0e55fa0cf98397aedefd17f6febcd661617d90d6bc4ec5e8ec",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/favorite.py",
+      "tested_original_sha256": "d6b066d1fa437776be5cdeb42a8989f113a6cd58675e8483357d1b62f6107c78",
+      "git_source_sha256": "aa23089443d40e66f90723c061585a21801984b4de0c7c163511a3e3f71080ce",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/forum.py",
+      "tested_original_sha256": "bad21b168c1e232e42b10dd24f1d3e8229d84144a3db40ed63dfcc73bb9091f4",
+      "git_source_sha256": "bad21b168c1e232e42b10dd24f1d3e8229d84144a3db40ed63dfcc73bb9091f4",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/product.py",
+      "tested_original_sha256": "c7ac2cf7ce526d65bc7a80d208f939f9a18a9a5806d69e08170031b9d4de013d",
+      "git_source_sha256": "ebf3d034fdb7af64be93c80acc62cc19f5210754163550eb8fdd937b53788e5c",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/transaction.py",
+      "tested_original_sha256": "75a48c71c9191ed1453db61eaeeafad982a094de6c0fcbb0c2caeaf7f9f63723",
+      "git_source_sha256": "a829d476aa6665469cf453d16566dac10a7514223c5e94931513862232bedd84",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/schemas/user.py",
+      "tested_original_sha256": "d52144b0ce34da6add118b8523d511d8f032a721489329ae08a6a5ddc8e63b7b",
+      "git_source_sha256": "e6ef6c14686ffc49d4407d8e829c09609549b183fb7aab3dcaafcecd017510be",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/__init__.py",
+      "tested_original_sha256": "305f8112d1c30ff0162158e930c89b3fa0dc934d20b326364facda47709ef968",
+      "git_source_sha256": "d7237b11a912dd8e06f4c30d42b8c4fed0370e9f0f028cd5b94c89c1f37b7603",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/activity_service.py",
+      "tested_original_sha256": "0076da8b9dced2624e9ca890e231bc9989e2672535b3915d8c9d456a42df64e6",
+      "git_source_sha256": "0076da8b9dced2624e9ca890e231bc9989e2672535b3915d8c9d456a42df64e6",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/auth_service.py",
+      "tested_original_sha256": "26c8a4fffd6fe82c719b23b9dfe1f56bd6617b6beb54a347a710e6c1a2e6d712",
+      "git_source_sha256": "194c48f2d79bc3d08cea4285f81c644c2be45058111f3e2e9df299f675bb10d4",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/favorite_service.py",
+      "tested_original_sha256": "1932051853f6b1c128672d84f53d3aa691c59d0f87f349862e9ba548996acb8f",
+      "git_source_sha256": "68776d47e64f8c89ee1df527ac15e5ddac626147c7b02b1ffe489c3cc5537642",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/forum_service.py",
+      "tested_original_sha256": "ea1bd72891fb1c234b2eb2c062ce286ec75430c396bcc3e815c32ba90a377829",
+      "git_source_sha256": "ea1bd72891fb1c234b2eb2c062ce286ec75430c396bcc3e815c32ba90a377829",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/image_storage.py",
+      "tested_original_sha256": "27d22dcd3359d0b6348022df60c30d2a4fd6d2eb92fac3e7e2ac919696476765",
+      "git_source_sha256": "27d22dcd3359d0b6348022df60c30d2a4fd6d2eb92fac3e7e2ac919696476765",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/product_service.py",
+      "tested_original_sha256": "80d3aca0de2f571d08e00e327dbe4ece2fa724dea265dd9994de68de0b936cc2",
+      "git_source_sha256": "438e65016e870a8fc0df85475a58b7eb9ba3932e5853f3ec95a5a86a7d21869d",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/transaction_service.py",
+      "tested_original_sha256": "09f0e6ff4d0125db92dc4f1d69fa1484ec76c14d8f597fb7cd54eb30eae0e684",
+      "git_source_sha256": "a4d0393f47ecf0c89398fce551b924f2c553abf63527649f0f5ab136ca7cb650",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/src/services/user_service.py",
+      "tested_original_sha256": "c8754fed6df7037d37a27e76661bb739b8963a343063a4a23c719f507ed30fba",
+      "git_source_sha256": "93f87fab862c40cf6dd23553514be8da5cf15bffcc88f71a9de882bf6b4ff292",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/__init__.py",
+      "tested_original_sha256": "e1f62f95f9c23a19ffad1baaa097cfa6161484e8e6e798df1db60891950fca1d",
+      "git_source_sha256": "c8373491c88d8f8bf150c484515590ee3abb419910e72628a9b9d02c81525c84",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/conftest.py",
+      "tested_original_sha256": "f31b716a95e187c48aacc63cb7ef27c6834b6ad5ad9aef62f7ebe39fc6ff6e1d",
+      "git_source_sha256": "c25c7a02d9ce0e7d908e82fb162f19325d8ea46f2760d604bee8af1182fdbbee",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_activity.py",
+      "tested_original_sha256": "66bb343e80547ba9823bee7cf38cc4383267976666d434d60c0e62dda7da76ba",
+      "git_source_sha256": "66bb343e80547ba9823bee7cf38cc4383267976666d434d60c0e62dda7da76ba",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_auth.py",
+      "tested_original_sha256": "6ef2c1289972849467d1eca34aaaf96405491e64e7cc63bbf6b1280df7f85263",
+      "git_source_sha256": "79c719dbd4bab62c3947e39b7f2f87de82567256dcf59e037913b2e5a8b157b5",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_cloud_storage.py",
+      "tested_original_sha256": "c0528649635ee40701b23e32651a98b9d61a234e76b5a25e05f2947b762a6c9c",
+      "git_source_sha256": "c0528649635ee40701b23e32651a98b9d61a234e76b5a25e05f2947b762a6c9c",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_forum.py",
+      "tested_original_sha256": "2216a127d0587c277ab31c9948a752403717bf9fc2b286e7a308f8d415513401",
+      "git_source_sha256": "2216a127d0587c277ab31c9948a752403717bf9fc2b286e7a308f8d415513401",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_frontend_delivery.py",
+      "tested_original_sha256": "500c5dcc65c363a3ca94067a9b8b8388115d49f3bd08bcd96bb5ba1eedd7a7bf",
+      "git_source_sha256": "500c5dcc65c363a3ca94067a9b8b8388115d49f3bd08bcd96bb5ba1eedd7a7bf",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_product_titles.py",
+      "tested_original_sha256": "1133bef72ca182a203c416299e7770b54ec880dfe076fe528e729c4b674f9ffc",
+      "git_source_sha256": "9c52bf169e7f341e00a68991dc10e434a5d1054de7db9584294067c7653b9d96",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_production_settings.py",
+      "tested_original_sha256": "9f312729868f2d8b1faa137ce730f762c06fb94e2a0e07cf5082247fcd80b380",
+      "git_source_sha256": "9f312729868f2d8b1faa137ce730f762c06fb94e2a0e07cf5082247fcd80b380",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_products.py",
+      "tested_original_sha256": "a8145a67494a1a7e3b9b5ef158ca58ad40e7fd9f4ff98aa34771cd086eacf9df",
+      "git_source_sha256": "afa5a416b6f09eac34c89c712a5e4c887b5a14f4cc2de89456a96d2184618f9b",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_trade_flow.py",
+      "tested_original_sha256": "b649a0811eaa4f0e25ad3b0a63d9d9029f986a8c9b70ceb02208bf863b55e184",
+      "git_source_sha256": "489069662420ddc687c30b13640af93dc7867bd5ffd94a7a5c7cdbe56e715b89",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_transaction_conflicts.py",
+      "tested_original_sha256": "65bdeb9bab482fe5fbd4b425cd8a48b000af31269be31c44b2d97c106fa2b4ca",
+      "git_source_sha256": "65bdeb9bab482fe5fbd4b425cd8a48b000af31269be31c44b2d97c106fa2b4ca",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tests/test_uploads.py",
+      "tested_original_sha256": "de184086fb6df4df0e5a0f34fd631795475913f6c0467b9cb27b97dfbff8571e",
+      "git_source_sha256": "de184086fb6df4df0e5a0f34fd631795475913f6c0467b9cb27b97dfbff8571e",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tools/__init__.py",
+      "tested_original_sha256": "93a1f4ae899ddc3c7269429bcb4ff703ed816a0e1bbef579799eef8ca3bc71de",
+      "git_source_sha256": "93a1f4ae899ddc3c7269429bcb4ff703ed816a0e1bbef579799eef8ca3bc71de",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/backend/tools/db_admin.py",
+      "tested_original_sha256": "780a679235b41bbb2798d4ddd6fa0e44530a456abaaefa26c03aedc10e89f931",
+      "git_source_sha256": "780a679235b41bbb2798d4ddd6fa0e44530a456abaaefa26c03aedc10e89f931",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/deploy/Dockerfile",
+      "tested_original_sha256": "fe1b8c92d7439c70facbd7312f89068fab16f7ef0be5a9a077708f330dd3637c",
+      "git_source_sha256": "fe1b8c92d7439c70facbd7312f89068fab16f7ef0be5a9a077708f330dd3637c",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/deploy/README.md",
+      "tested_original_sha256": "095aceb978dd4b269546f5bb622234a7bcfb580cea3199f364e43d11f9cd856f",
+      "git_source_sha256": "095aceb978dd4b269546f5bb622234a7bcfb580cea3199f364e43d11f9cd856f",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/deploy/start.py",
+      "tested_original_sha256": "52233710d607241dcb9f76c3b2585b77420df3a0a8f97a454ab1a9fca3dbd172",
+      "git_source_sha256": "52233710d607241dcb9f76c3b2585b77420df3a0a8f97a454ab1a9fca3dbd172",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/deploy/test_start.py",
+      "tested_original_sha256": "ff713d5f64dca157b8470ce6832b45bf33fe1be03bb13b66cff080b15ac1b99c",
+      "git_source_sha256": "ff713d5f64dca157b8470ce6832b45bf33fe1be03bb13b66cff080b15ac1b99c",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/docs/ACCEPTANCE_20261030.md",
+      "tested_original_sha256": "81db693bd391442ae93153704ac317eb0732670f3c41cb8a6c57a856eb4a4c4f",
+      "git_source_sha256": "81db693bd391442ae93153704ac317eb0732670f3c41cb8a6c57a856eb4a4c4f",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/docs/ACCEPTANCE_AND_DEMO.md",
+      "tested_original_sha256": "7652c8f7a20999311e41df198eeb28122c2d0d9a3d92c162d721fe6957933cb9",
+      "git_source_sha256": "835d4528ba68deec37e2d9413892c8a49402d5d66125e76aa25887e8a55a7997",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/docs/AGENT_ONBOARDING.md",
+      "tested_original_sha256": "12a41252d79f2b99730075ba47497ca8ca51b4fc969506c0ab9af4bc8f464bcb",
+      "git_source_sha256": "21ad81cf40e2574b93f87d4c94b9994cb7680e8adcc4a795f20e012e12103236",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/docs/AUDIT_LOG.md",
+      "tested_original_sha256": "84e39ec93d0f2e14542c198a0fa17bb2409094bdac1c386780afb9041f972f42",
+      "git_source_sha256": "e7813b76cb79f5a1dc784d3a93bac88d7f1063710e712ea4c24543610a6e6d4b",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/docs/DEMO_DATA.json",
+      "tested_original_sha256": "71090d326a8bbe68b4c8694d2e3d0fb2b01b212c7092ea9d250b937d298f3a88",
+      "git_source_sha256": "71090d326a8bbe68b4c8694d2e3d0fb2b01b212c7092ea9d250b937d298f3a88",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/docs/HANDOFF_20261030.md",
+      "tested_original_sha256": "baf84ec9e7a66252c7765a5b0112638cc42c01380ed6e0665b7665e3f29b7732",
+      "git_source_sha256": "baf84ec9e7a66252c7765a5b0112638cc42c01380ed6e0665b7665e3f29b7732",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/docs/HANDOFF_BRIEF.md",
+      "tested_original_sha256": "90b61cdb92bb7a28badcd8eeab9edb53c57c1f491143e9c0ee579d59d6871bdb",
+      "git_source_sha256": "2a79a547487e52bed76310f778062c7c33de868cea9ed75be85f2ee72d88949b",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/docs/MESSAGES_AND_LIKES.md",
+      "tested_original_sha256": "2058eeaf5aaa4ee4a3b79fd328058a57d685b1cb0c81e8cf0a71aeec78cc8ff9",
+      "git_source_sha256": "2058eeaf5aaa4ee4a3b79fd328058a57d685b1cb0c81e8cf0a71aeec78cc8ff9",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/docs/PROJECT_CHARTER.md",
+      "tested_original_sha256": "1e8abacc2040f73376b323e676ec052e8078be50806cdbef6329e45297d37ceb",
+      "git_source_sha256": "75ac212c9722875136f7585570e68a72be5088578b9d73b8834fd85bc3f147cd",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/docs/PROJECT_PROGRESS_REPORT.md",
+      "tested_original_sha256": "185546fedb9735301e27de625880b0829e41944f9570e13d91c19a9d95fdcf6d",
+      "git_source_sha256": "8806b31ee3ec3414887c4473387ceef3ac57ed94fe7b2cb243a36ba974fe5a1d",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/docs/PUBLIC_DEMO.md",
+      "tested_original_sha256": "bd1fc1f29cc7524cc6c52b1fc7c473a58c53448d3d8c57adb0bffedd4370ea52",
+      "git_source_sha256": "bd1fc1f29cc7524cc6c52b1fc7c473a58c53448d3d8c57adb0bffedd4370ea52",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/docs/UI_GAP_ANALYSIS.md",
+      "tested_original_sha256": "56aca1dc2613fa83ceed881fb7e8fd81bfb7cf81668caaf286a8c6f19587ee6c",
+      "git_source_sha256": "ff53c6948d38528666c42dc8badb9623d1f34ded3d4f6b81659e4a09fbf9aed5",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/index.html",
+      "tested_original_sha256": "415336097eaf1d548360ab8ccc18119d36354511666f244c599e9dce9dc66541",
+      "git_source_sha256": "415336097eaf1d548360ab8ccc18119d36354511666f244c599e9dce9dc66541",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/package-lock.json",
+      "tested_original_sha256": "b307037b8eb4481870d6207067159531d4766bb4aa453840b21d59bfedd3bd84",
+      "git_source_sha256": "b307037b8eb4481870d6207067159531d4766bb4aa453840b21d59bfedd3bd84",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/package.json",
+      "tested_original_sha256": "5801577abc62343d3ff452774de7c3a7a5204f82dc10a13f84117c6feba6245d",
+      "git_source_sha256": "38e92d40ecacf9a25f9f3a1a7e49e8d78bda2cb7c00a1dd48c918bdd83d1568b",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/prototype/README.md",
+      "tested_original_sha256": "05d094cbc5fda74b978c102f92320c0f2d3e3307302f3e670547d3c2864f96a3",
+      "git_source_sha256": "05d094cbc5fda74b978c102f92320c0f2d3e3307302f3e670547d3c2864f96a3",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/avatars/avatar_cat.png",
+      "tested_original_sha256": "891da5a8781c50a9c72205f6a3efd887e470b82508bc929878d0040f3b256935",
+      "git_source_sha256": "891da5a8781c50a9c72205f6a3efd887e470b82508bc929878d0040f3b256935",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/avatars/avatar_fzu_daily.png",
+      "tested_original_sha256": "b8efb3d031056262cfcdd06acea546a5009502be0263f7fb1760b52f7fd32afd",
+      "git_source_sha256": "b8efb3d031056262cfcdd06acea546a5009502be0263f7fb1760b52f7fd32afd",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/avatars/avatar_lime.png",
+      "tested_original_sha256": "44975bd2b715ce3fd36eb3d30f1d07d2e445e45d59e04b1d49b4ffbe7c9bee11",
+      "git_source_sha256": "44975bd2b715ce3fd36eb3d30f1d07d2e445e45d59e04b1d49b4ffbe7c9bee11",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/avatars/avatar_math.png",
+      "tested_original_sha256": "b091a7260e371689baeb14ea0c6698611bcd53a17e5b2856c94c68c5ce19350a",
+      "git_source_sha256": "b091a7260e371689baeb14ea0c6698611bcd53a17e5b2856c94c68c5ce19350a",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/avatars/avatar_taro.png",
+      "tested_original_sha256": "e5d9ec7e6f1d322f01b9b30bbf4beb34f643673e695579b3e97c37a25c336ed9",
+      "git_source_sha256": "e5d9ec7e6f1d322f01b9b30bbf4beb34f643673e695579b3e97c37a25c336ed9",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/forum_freshman.png",
+      "tested_original_sha256": "2ec4b0f79cb2c8efd3a68b457ca9fd7a8cbe08c6f16d7d661101a65403587266",
+      "git_source_sha256": "2ec4b0f79cb2c8efd3a68b457ca9fd7a8cbe08c6f16d7d661101a65403587266",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/forum_library.png",
+      "tested_original_sha256": "30d6be13bcdbc0a119a47e4e69ba6492851ca48e0f0ba571a31f100d830c2431",
+      "git_source_sha256": "30d6be13bcdbc0a119a47e4e69ba6492851ca48e0f0ba571a31f100d830c2431",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/fzu_campus_bg.png",
+      "tested_original_sha256": "b8417913f7f69e2aded5ab372f3540b61d6c38f6806173e9c7b0981ebf164553",
+      "git_source_sha256": "b8417913f7f69e2aded5ab372f3540b61d6c38f6806173e9c7b0981ebf164553",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/goods_airpods.png",
+      "tested_original_sha256": "5c71a881e1be3b7731e633283e945dfcbd313128c0ea67abe093fe165ccca3df",
+      "git_source_sha256": "5c71a881e1be3b7731e633283e945dfcbd313128c0ea67abe093fe165ccca3df",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/goods_desk_lamp.png",
+      "tested_original_sha256": "dab38e55f9f761f7b7ae858ffa999bb7ef653c1484e888b9ea267f2f530d9495",
+      "git_source_sha256": "dab38e55f9f761f7b7ae858ffa999bb7ef653c1484e888b9ea267f2f530d9495",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/goods_math_book.png",
+      "tested_original_sha256": "5d36482fdfb768e1842afae7c231a02a42ffd1133296aa7f6176dcd249a67891",
+      "git_source_sha256": "5d36482fdfb768e1842afae7c231a02a42ffd1133296aa7f6176dcd249a67891",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/icon_forum_chat.png",
+      "tested_original_sha256": "16089165c58258d8574072e3cd9ef85d44a1fc7e71ac7a26b327a7e95d929cc4",
+      "git_source_sha256": "16089165c58258d8574072e3cd9ef85d44a1fc7e71ac7a26b327a7e95d929cc4",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/icon_idle_bag.png",
+      "tested_original_sha256": "115f1c03a723fcd280c4a1fb95a10905fdfee8cd12cd6a9f078cd2c29af1a2d6",
+      "git_source_sha256": "115f1c03a723fcd280c4a1fb95a10905fdfee8cd12cd6a9f078cd2c29af1a2d6",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/logo_brand_area.png",
+      "tested_original_sha256": "f2ca64b71254ecf92d009f41f4f1263fbfc2913028572ed106accd242ad73f96",
+      "git_source_sha256": "f2ca64b71254ecf92d009f41f4f1263fbfc2913028572ed106accd242ad73f96",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/logo_brand_transparent.png",
+      "tested_original_sha256": "7559328033aadecfdbfe1c04ec86ce355f9b033988af02ea461d2d2c982e04a2",
+      "git_source_sha256": "7559328033aadecfdbfe1c04ec86ce355f9b033988af02ea461d2d2c982e04a2",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/logo_clean_raw.png",
+      "tested_original_sha256": "b724fe9d258535ed927e11211684609ca08245c2938e331f748d432c704c841e",
+      "git_source_sha256": "b724fe9d258535ed927e11211684609ca08245c2938e331f748d432c704c841e",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/assets/images/logo_fubangbang_clean.png",
+      "tested_original_sha256": "f9f6914477955fbab5caf4e74fad448feca03b38d02ed125266889ffa76b7b77",
+      "git_source_sha256": "f9f6914477955fbab5caf4e74fad448feca03b38d02ed125266889ffa76b7b77",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/public/favicon.svg",
+      "tested_original_sha256": "4d1068592e40d006ee0176449a2905879e04161d0810ae4b5fd06f4cc162f2e1",
+      "git_source_sha256": "4d1068592e40d006ee0176449a2905879e04161d0810ae4b5fd06f4cc162f2e1",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/render.yaml",
+      "tested_original_sha256": "6c0978b080b4e9316bd8962bfea8c8c9185da5f74637d4b8772db004c28d5ed3",
+      "git_source_sha256": "6c0978b080b4e9316bd8962bfea8c8c9185da5f74637d4b8772db004c28d5ed3",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/resource/Fubangbang_UI\u7ec4\u539f\u578b\u8bbe\u8ba1\u4efb\u52a1\u8bf4\u660e.docx",
+      "tested_original_sha256": "57fef1be4b9da79a8841be8b6e528d26b58bbfd20150c867b30ed93055fa755e",
+      "git_source_sha256": "57fef1be4b9da79a8841be8b6e528d26b58bbfd20150c867b30ed93055fa755e",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/resource/README.docx",
+      "tested_original_sha256": "52c0246e74bebd74ff0e35045fc2c8ed187be56ea1c49dee7e69617b750bd341",
+      "git_source_sha256": "52c0246e74bebd74ff0e35045fc2c8ed187be56ea1c49dee7e69617b750bd341",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/resource/[ \u798f\u5e2e\u5e2e ] \u9879\u76ee\u5185\u90e8\u8bf4\u660e\u6587\u6863_\u521d\u7248.docx",
+      "tested_original_sha256": "142c13922f7a422a7b1eee8e82ed6f07263f1655ca6dc49fae985876df3cf342",
+      "git_source_sha256": "142c13922f7a422a7b1eee8e82ed6f07263f1655ca6dc49fae985876df3cf342",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/resource/\u8f6f\u4ef6\u5de5\u7a0b\u56e2\u961f\u7b2c\u4e8c\u6b21\u4f5c\u4e1a\u7cbe\u7b80.docx",
+      "tested_original_sha256": "54c986d8e6e35e506565ff68bf5c027d538400deca4776065c758c4c1169c2e0",
+      "git_source_sha256": "54c986d8e6e35e506565ff68bf5c027d538400deca4776065c758c4c1169c2e0",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/run-production.bat",
+      "tested_original_sha256": "b3a623a970e2afb4ddd67d5742933b327f532df84a75c80c75f37e6108e187a3",
+      "git_source_sha256": "b3a623a970e2afb4ddd67d5742933b327f532df84a75c80c75f37e6108e187a3",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/build_release.js",
+      "tested_original_sha256": "41fa2376b0ff8ab0cd03d6365111ac671867c989a6d43b682bbba4e9919c818b",
+      "git_source_sha256": "41fa2376b0ff8ab0cd03d6365111ac671867c989a6d43b682bbba4e9919c818b",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/delivery_source.py",
+      "tested_original_sha256": "4bd48eda23cde04a856f50241c5b8e5c081c6ffc2b15264e1d6b7837ce076e20",
+      "git_source_sha256": "4bd48eda23cde04a856f50241c5b8e5c081c6ffc2b15264e1d6b7837ce076e20",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/export_cloud_source.py",
+      "tested_original_sha256": "eb27a00ea5a741c663d7e10de05f2bae0a1eb1a0ec6a7df1b9213c5974391a96",
+      "git_source_sha256": "eb27a00ea5a741c663d7e10de05f2bae0a1eb1a0ec6a7df1b9213c5974391a96",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/generate_bat_files.py",
+      "tested_original_sha256": "b834fb517045ae36b1e3da6c138d6aa1052ef9a25c72356bb86622fcf6f797f3",
+      "git_source_sha256": "b834fb517045ae36b1e3da6c138d6aa1052ef9a25c72356bb86622fcf6f797f3",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/local_runtime.js",
+      "tested_original_sha256": "50df22daa8e65eb40a8bd340411ebe1f6815f1e4001da775b193309327d60662",
+      "git_source_sha256": "50df22daa8e65eb40a8bd340411ebe1f6815f1e4001da775b193309327d60662",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/package_delivery.py",
+      "tested_original_sha256": "01f152ee09b4033bab234fbf701958b55a7b88dbe37a3e08f0e0820fe4f003ad",
+      "git_source_sha256": "01f152ee09b4033bab234fbf701958b55a7b88dbe37a3e08f0e0820fe4f003ad",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/postgres_cli.js",
+      "tested_original_sha256": "f24e09496022c73d06bba749ae1a9b90fc413f646f36b2cd372f33d317be77dc",
+      "git_source_sha256": "f24e09496022c73d06bba749ae1a9b90fc413f646f36b2cd372f33d317be77dc",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/postgres_local.py",
+      "tested_original_sha256": "e433d389c6d62d90dc06dc980a0d55c4d8dfc983a6f161e954a5f6ffdc62c433",
+      "git_source_sha256": "e433d389c6d62d90dc06dc980a0d55c4d8dfc983a6f161e954a5f6ffdc62c433",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/postgres_runtime.js",
+      "tested_original_sha256": "fe59a4148371b6d457a30fc46378cd98009899d7bf99210d7de2333c3e15fefb",
+      "git_source_sha256": "fe59a4148371b6d457a30fc46378cd98009899d7bf99210d7de2333c3e15fefb",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/prepare_prototype.js",
+      "tested_original_sha256": "3f7172f717a2ef8ef05e80c67f3dffb958717541ad1e094dc6904a8090651452",
+      "git_source_sha256": "3f7172f717a2ef8ef05e80c67f3dffb958717541ad1e094dc6904a8090651452",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/run_e2e.js",
+      "tested_original_sha256": "0a5ea69a01c52050b0e59c66f80421a1b0a73d56f3eb529aab268876df197bc8",
+      "git_source_sha256": "0a5ea69a01c52050b0e59c66f80421a1b0a73d56f3eb529aab268876df197bc8",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/server.ps1",
+      "tested_original_sha256": "62267661a40f5e75ae30e0f661246d80ed8ce0e8962adda093ddd739e0f059c9",
+      "git_source_sha256": "62267661a40f5e75ae30e0f661246d80ed8ce0e8962adda093ddd739e0f059c9",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/setup_backend.js",
+      "tested_original_sha256": "2dbea284d5e9497da4cc7268011a382634e22fcc83c82ea3fc1dd6c81e55c28a",
+      "git_source_sha256": "2dbea284d5e9497da4cc7268011a382634e22fcc83c82ea3fc1dd6c81e55c28a",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/start_delivery.js",
+      "tested_original_sha256": "170f08f07f2e4f5bf5ee0eb29c9b5f6e16b498f325af704fc1f6ca3788f28c8f",
+      "git_source_sha256": "170f08f07f2e4f5bf5ee0eb29c9b5f6e16b498f325af704fc1f6ca3788f28c8f",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/start_local.js",
+      "tested_original_sha256": "4b7b0a4188b54ab93fb2ac59f1f560c60abdc9608c0fcfcff17321d9e0e26834",
+      "git_source_sha256": "4b7b0a4188b54ab93fb2ac59f1f560c60abdc9608c0fcfcff17321d9e0e26834",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/start_public_demo.py",
+      "tested_original_sha256": "8f3f7110d06fb2ad362ab62cc1886dffeb48a87792aa92b9b2114f9ac493112b",
+      "git_source_sha256": "8f3f7110d06fb2ad362ab62cc1886dffeb48a87792aa92b9b2114f9ac493112b",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/start_release.js",
+      "tested_original_sha256": "d79a3f1ee88985ac0543e992da9a95371eda75f4e6acf1f82df3d6a6f0fb0b3f",
+      "git_source_sha256": "d79a3f1ee88985ac0543e992da9a95371eda75f4e6acf1f82df3d6a6f0fb0b3f",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/take_screenshots.js",
+      "tested_original_sha256": "28a757cbee09c1bf74ce74c68004bfa13cc0d56bcd5c5a7078701bf9800137a4",
+      "git_source_sha256": "28a757cbee09c1bf74ce74c68004bfa13cc0d56bcd5c5a7078701bf9800137a4",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/test_activity_e2e.js",
+      "tested_original_sha256": "e1a2992b6d4e649899c09f9652c000b660ad505b42db2b8ef8ae314677539ef7",
+      "git_source_sha256": "e1a2992b6d4e649899c09f9652c000b660ad505b42db2b8ef8ae314677539ef7",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/test_delivery_source.py",
+      "tested_original_sha256": "0d8678ebd713d87527c81764260d21fe0c563d92e74068e43d3c0f69964e61ba",
+      "git_source_sha256": "0d8678ebd713d87527c81764260d21fe0c563d92e74068e43d3c0f69964e61ba",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/test_e2e.js",
+      "tested_original_sha256": "95e88452e6fe47478628ddb12f837f86ae4ab516795aa2e99f1af3a92d550621",
+      "git_source_sha256": "95e88452e6fe47478628ddb12f837f86ae4ab516795aa2e99f1af3a92d550621",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/test_forum_e2e.js",
+      "tested_original_sha256": "09db17610ddae77a627353e392067ed44f8409cb336a7fd9c61b069d70e2b479",
+      "git_source_sha256": "09db17610ddae77a627353e392067ed44f8409cb336a7fd9c61b069d70e2b479",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/scripts/test_product_titles_e2e.js",
+      "tested_original_sha256": "1d265d5c37cf9637d0357853cd055550b23becd261fceb67cd74c881ebd3af1b",
+      "git_source_sha256": "d454383eeeb1dc9a1a3847bd93d4a30725d8b6ab932a385b4b969eb227525e9d",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/scripts/verify_layout.js",
+      "tested_original_sha256": "80d47e79a149ff009b6ab214562d3dbf64bb95d0cf75f96678af36b0343867d2",
+      "git_source_sha256": "80d47e79a149ff009b6ab214562d3dbf64bb95d0cf75f96678af36b0343867d2",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/App.vue",
+      "tested_original_sha256": "eec52454e5508560ab588d906fda29cae71aeb740aa26adca05d2f2bd194d434",
+      "git_source_sha256": "eec52454e5508560ab588d906fda29cae71aeb740aa26adca05d2f2bd194d434",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/api/activity.ts",
+      "tested_original_sha256": "705369778fc495ecb5079eee6fbb1d2c056eec910f3609b3345706a48109b8f1",
+      "git_source_sha256": "705369778fc495ecb5079eee6fbb1d2c056eec910f3609b3345706a48109b8f1",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/api/auth.ts",
+      "tested_original_sha256": "cb081899be6e676294c9ab206a1e911d59ea158961318c1f52e734357403faf0",
+      "git_source_sha256": "cb081899be6e676294c9ab206a1e911d59ea158961318c1f52e734357403faf0",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/api/forum.ts",
+      "tested_original_sha256": "1d3ce0b4af942bcfef1e0b1f375170ed2dd75abac84484d64e6aa61bd5f6b7dd",
+      "git_source_sha256": "edcaff43f60d739079a9881103912cde4470fbc4f0ea71dff022e0e7c66b5a2b",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/api/product.ts",
+      "tested_original_sha256": "67fd9db47286bcf7c8183d58c8587b89f65bbe0c7afc1237639352ffbc33536b",
+      "git_source_sha256": "03891bf9b5bf1db1e97e2fbe26e68fa02e641dccc84befd4313ea3bb0088c6dc",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/api/request.ts",
+      "tested_original_sha256": "8602109d54cac6205bd4a3eb4ba7d6ea4c268efe60a8c3c62f46048e09933128",
+      "git_source_sha256": "8602109d54cac6205bd4a3eb4ba7d6ea4c268efe60a8c3c62f46048e09933128",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/api/trade.ts",
+      "tested_original_sha256": "f56500f29de5ff8ea18782f7b17d4e8765bcdb0f02c76e85a480745a30d167ac",
+      "git_source_sha256": "f56500f29de5ff8ea18782f7b17d4e8765bcdb0f02c76e85a480745a30d167ac",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/AppDialog.vue",
+      "tested_original_sha256": "a20d21b9c42caf777d3e92f71e70cf702bdbbcf3a37a524708f2a444f0c6cad0",
+      "git_source_sha256": "a20d21b9c42caf777d3e92f71e70cf702bdbbcf3a37a524708f2a444f0c6cad0",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/AppHeader.vue",
+      "tested_original_sha256": "efc495a8defec23dd725890215c66994a74403c534bb7077843d39b1ee38ad14",
+      "git_source_sha256": "efc495a8defec23dd725890215c66994a74403c534bb7077843d39b1ee38ad14",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/BottomNavigation.vue",
+      "tested_original_sha256": "1931cb44ae58f5fffdbc93c02813b38c131d20a9b6441df0ed9791fdd728f373",
+      "git_source_sha256": "1931cb44ae58f5fffdbc93c02813b38c131d20a9b6441df0ed9791fdd728f373",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/LikeButton.vue",
+      "tested_original_sha256": "77846d2b625aca902ecbb119fdda4d0c80d75931eb48116ba4597fbcc5431b50",
+      "git_source_sha256": "77846d2b625aca902ecbb119fdda4d0c80d75931eb48116ba4597fbcc5431b50",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/NotificationBar.vue",
+      "tested_original_sha256": "92969c92523ca711ba0871ff6cc6ad2f1da3ebca66627fa02da1f35452916fa2",
+      "git_source_sha256": "92969c92523ca711ba0871ff6cc6ad2f1da3ebca66627fa02da1f35452916fa2",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/RequestState.vue",
+      "tested_original_sha256": "0c9a74dde2ce5a63fd5dcd52ae9a7fbcff3aa01a87c9dffb3171cb01fd1356cd",
+      "git_source_sha256": "0c9a74dde2ce5a63fd5dcd52ae9a7fbcff3aa01a87c9dffb3171cb01fd1356cd",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/common/SearchBar.vue",
+      "tested_original_sha256": "afe97b7cb4fe8e131fff7627f0c3248543a7673e971ce099ac883993ac3a3bed",
+      "git_source_sha256": "afe97b7cb4fe8e131fff7627f0c3248543a7673e971ce099ac883993ac3a3bed",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/forum/ForumPostCard.vue",
+      "tested_original_sha256": "88b56940a133cbd203fea7dfb84fa73195d71bd8ae3594269aed9255a0aad4a8",
+      "git_source_sha256": "88b56940a133cbd203fea7dfb84fa73195d71bd8ae3594269aed9255a0aad4a8",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/home/FeatureEntryCard.vue",
+      "tested_original_sha256": "16ab9f742c107b31da1ada821d5d1091e881a29641a3642c65ca69ce8336b423",
+      "git_source_sha256": "16ab9f742c107b31da1ada821d5d1091e881a29641a3642c65ca69ce8336b423",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/home/ForumSection.vue",
+      "tested_original_sha256": "46f55f404d64f774e50c1c1b407b8d54825a2884394709a97840a5b969a2470a",
+      "git_source_sha256": "46f55f404d64f774e50c1c1b407b8d54825a2884394709a97840a5b969a2470a",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/home/ProductSection.vue",
+      "tested_original_sha256": "0bb695ff240957d2b841f6e82b57850fd8d6c0fe036712eecf2279438749bc8c",
+      "git_source_sha256": "0bb695ff240957d2b841f6e82b57850fd8d6c0fe036712eecf2279438749bc8c",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/components/product/ProductCard.vue",
+      "tested_original_sha256": "bd9c744ae0018546bea58f0f81d7228a9826f2835e1db3b230aa4cbfb3c91fca",
+      "git_source_sha256": "bd9c744ae0018546bea58f0f81d7228a9826f2835e1db3b230aa4cbfb3c91fca",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/composables/useProductCover.ts",
+      "tested_original_sha256": "b5ac2aea9865ff7301a7a656865435d94f72ec1ddf4324fad8eaf93953f33c2b",
+      "git_source_sha256": "b5ac2aea9865ff7301a7a656865435d94f72ec1ddf4324fad8eaf93953f33c2b",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/main.ts",
+      "tested_original_sha256": "11f4b98648f96dd62ddf0cbe4e8d5d057fd3cc55bbbe0839afc274e77b2b2681",
+      "git_source_sha256": "11f4b98648f96dd62ddf0cbe4e8d5d057fd3cc55bbbe0839afc274e77b2b2681",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/mock/index.ts",
+      "tested_original_sha256": "5dc61b62f91dd3eeb740c53bfe32332e2c5d46b8ec87a7cd2c3c64792c212d20",
+      "git_source_sha256": "5dc61b62f91dd3eeb740c53bfe32332e2c5d46b8ec87a7cd2c3c64792c212d20",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/router/index.ts",
+      "tested_original_sha256": "86dafdf1127f0d70271e555337cf8f92f17e3f0d61f6eb866ebfffa138a28c8e",
+      "git_source_sha256": "86dafdf1127f0d70271e555337cf8f92f17e3f0d61f6eb866ebfffa138a28c8e",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/stores/notifications.ts",
+      "tested_original_sha256": "3428ddbd55ec39cc4df197eb013f67572c78108c0f4311ec4b319e5c2e7c1745",
+      "git_source_sha256": "3428ddbd55ec39cc4df197eb013f67572c78108c0f4311ec4b319e5c2e7c1745",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/stores/user.ts",
+      "tested_original_sha256": "31c70dbecb532e79f32677e0ed9f4f8cf834958cb0761def3e2221eacf20606d",
+      "git_source_sha256": "31c70dbecb532e79f32677e0ed9f4f8cf834958cb0761def3e2221eacf20606d",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/styles/account.css",
+      "tested_original_sha256": "96c8743205fb088e993eb00f92bd163ffe3874abbf92d5a26816ad10705f04ad",
+      "git_source_sha256": "96c8743205fb088e993eb00f92bd163ffe3874abbf92d5a26816ad10705f04ad",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/styles/forum.css",
+      "tested_original_sha256": "1c503603bbd709474af67d10061b248a920b82b3887b85c32e1586f743ecec2c",
+      "git_source_sha256": "1c503603bbd709474af67d10061b248a920b82b3887b85c32e1586f743ecec2c",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/styles/main.css",
+      "tested_original_sha256": "12ccb98bc3c5d8d78046869ebdb327f721647fdda06693260815059172554573",
+      "git_source_sha256": "12ccb98bc3c5d8d78046869ebdb327f721647fdda06693260815059172554573",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/styles/variables.css",
+      "tested_original_sha256": "7351f516efcf533bf0c0e5baba7f998c46faac8973847d60564024aa15862e86",
+      "git_source_sha256": "7351f516efcf533bf0c0e5baba7f998c46faac8973847d60564024aa15862e86",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/types/index.ts",
+      "tested_original_sha256": "454c0c3cf0c73784375781fce2254b9521d0e62e34328ae3ccf32f17939be1de",
+      "git_source_sha256": "454c0c3cf0c73784375781fce2254b9521d0e62e34328ae3ccf32f17939be1de",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/views/AccountSettings.vue",
+      "tested_original_sha256": "22ac162e0d9f0abd35677da6bcf9dce533574cb46fd5f61161e50cd4e2a4ca9e",
+      "git_source_sha256": "22ac162e0d9f0abd35677da6bcf9dce533574cb46fd5f61161e50cd4e2a4ca9e",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/views/Favorites.vue",
+      "tested_original_sha256": "cd4b267c67047020b38301c6883915254d1ac64be1e3c58587e7cfb9f1af9105",
+      "git_source_sha256": "cd4b267c67047020b38301c6883915254d1ac64be1e3c58587e7cfb9f1af9105",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/views/ForumList.vue",
+      "tested_original_sha256": "4df34b7a1493c2f85fe8640bc622ebd37b1318d0884c144a671d9dee11454996",
+      "git_source_sha256": "83516ef825c0f1e6e6744413416f7a2d54efae4bf045fac8893730c7542976f2",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/Home.vue",
+      "tested_original_sha256": "8ae3de9a29e983f77b9855b0ba6309426c69a11e1e2f9290da3b92a482ae27d1",
+      "git_source_sha256": "d87904252da2cc43efe2234c266045e3f4ccb9f3cea0d2d20d01db85d1817d69",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/IdleMarket.vue",
+      "tested_original_sha256": "559960d07c3a998c82fb3bfda203c1d42ecee71261f9820d5f6cbe27897f0e8b",
+      "git_source_sha256": "0956649532bd41089deab3785dc89b6d6b53cff61d13121f63e2cf4b02bd4c5c",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/Login.vue",
+      "tested_original_sha256": "405f6c75f76ae9ed982a63920d187f55c07da0dce26e35f571e84b7aeda98d33",
+      "git_source_sha256": "f40669cd5cbaac3972389c38c0889f8667562ff97eaafe641113922c88e55894",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/MyProducts.vue",
+      "tested_original_sha256": "18097e01f1b9c8da1af95ca5c3b798cc09b8f1718f1d2270935ac00cfc950353",
+      "git_source_sha256": "18097e01f1b9c8da1af95ca5c3b798cc09b8f1718f1d2270935ac00cfc950353",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/views/Notifications.vue",
+      "tested_original_sha256": "951ab29b106e1782910bc34fdab0dd7b63f6635aef84271e55e26d0cc1d11651",
+      "git_source_sha256": "951ab29b106e1782910bc34fdab0dd7b63f6635aef84271e55e26d0cc1d11651",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/views/PostDetail.vue",
+      "tested_original_sha256": "5b96209cdc4e4eb92893895a1b9fbac2c165972d1359ea09314143d7b08e2fa4",
+      "git_source_sha256": "11260b597b5bd66001cc270472d2ebe50ac283047836f5059f0ed4d53435cd28",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/PostEditor.vue",
+      "tested_original_sha256": "6ca70eec778b8396cdcc9daa35ab867177cb424c711c1f4118b1e044ea4794cb",
+      "git_source_sha256": "6ca70eec778b8396cdcc9daa35ab867177cb424c711c1f4118b1e044ea4794cb",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/views/ProductDetail.vue",
+      "tested_original_sha256": "4bf00feb2b2507c998cd6da193d7cab3a0f443de93eaaeeab533d63a9aecd62f",
+      "git_source_sha256": "88c21467987034e4069f5d62aab9da63613bab58b32b84d32f768f7fa737a44e",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/Profile.vue",
+      "tested_original_sha256": "2597740710043b204b1e590b43253afb3c111bb3e926ea8874b069efcb21a50c",
+      "git_source_sha256": "8645bbe54456630170196dc645a3c79655d01284db5280dd979dbe2f85813910",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/Publish.vue",
+      "tested_original_sha256": "9df03a1658cfe6943f9bf068b080fb5ac4a9360e9e420b883870e48e90b04a87",
+      "git_source_sha256": "9aad7e56912e9af3a0ea23b982bce71bcb4409dd423a0020c9f01d6e3b122cc8",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/Register.vue",
+      "tested_original_sha256": "964157df9d1ea0c1b53df10482dc49a3575c8a8b3f5c6118cdb17e32dd2f103f",
+      "git_source_sha256": "42e17a12f1e301066e412a2a77b1b387c5a524f3a665ab42d02ad6977facb7e2",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/src/views/Transactions.vue",
+      "tested_original_sha256": "1e924aec577b183fcd263fb029e048c1909e8754f0a93530ced0d9b6d9786320",
+      "git_source_sha256": "1e924aec577b183fcd263fb029e048c1909e8754f0a93530ced0d9b6d9786320",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/src/vite-env.d.ts",
+      "tested_original_sha256": "cb3a8a70a87f0b1872244cd0bbe5bb5ddd602d820b7766a4d515b04eab8c40c7",
+      "git_source_sha256": "cb3a8a70a87f0b1872244cd0bbe5bb5ddd602d820b7766a4d515b04eab8c40c7",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/start-local.bat",
+      "tested_original_sha256": "5abed981d3853d866705c664738855e4a98afb9ef4cb3316d7811ddd4cedeecb",
+      "git_source_sha256": "5abed981d3853d866705c664738855e4a98afb9ef4cb3316d7811ddd4cedeecb",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/start-postgres.bat",
+      "tested_original_sha256": "f1c8d395f2e7486a59da5910b8f956018c935f67096d4303f28bd56dc3469833",
+      "git_source_sha256": "f1c8d395f2e7486a59da5910b8f956018c935f67096d4303f28bd56dc3469833",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/start-public-demo.bat",
+      "tested_original_sha256": "74215c660f05c7cc03b9d7a5655f05d393faba0cb2cf2f6eddb7742e68117c58",
+      "git_source_sha256": "74215c660f05c7cc03b9d7a5655f05d393faba0cb2cf2f6eddb7742e68117c58",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/tsconfig.json",
+      "tested_original_sha256": "7dc2287b1958077263f1c0ca48c33116a211e165d99f629dbc6db668070391aa",
+      "git_source_sha256": "7dc2287b1958077263f1c0ca48c33116a211e165d99f629dbc6db668070391aa",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/tsconfig.node.json",
+      "tested_original_sha256": "9e2abb169ea87b7190613a1d4da57ca608463a453bd4231fa3aeee5e308370dd",
+      "git_source_sha256": "9e2abb169ea87b7190613a1d4da57ca608463a453bd4231fa3aeee5e308370dd",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/vite.config.ts",
+      "tested_original_sha256": "a247f2065ad006792206d4a4c23a97313f257a740147326b56a362ebc206ea7a",
+      "git_source_sha256": "a247f2065ad006792206d4a4c23a97313f257a740147326b56a362ebc206ea7a",
+      "line_endings_normalized": false
+    },
+    {
+      "path": "source/CampusLink/\u4e00\u952e\u542f\u52a8(\u6e90\u7801\u5f00\u53d1\u7248).bat",
+      "tested_original_sha256": "e2e2014d60bdda08a29e02706aa9f52dcea78812f29983c411993fee38e1c898",
+      "git_source_sha256": "c959e0f4019779a228d22bb18c2a3c1b4f920c14d3110e8f747a15205414f6d1",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/\u4e00\u952e\u542f\u52a8\u9884\u89c8.bat",
+      "tested_original_sha256": "c25148cd744db8c9877b892c0384aa388aeb3e05ba67b08afdfedb74a9439523",
+      "git_source_sha256": "7a22d2c117bcb206ff5e6891be2d62a19fe44b08cab6dbe5f744e00c0f728724",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/\u53cc\u51fb\u76f4\u63a5\u9884\u89c8(\u514d\u88c5\u73af\u5883).bat",
+      "tested_original_sha256": "90cdd0e52b7ad1680cc4fdf71817e92c0cc8f721758cf26bda5ca9483e684b91",
+      "git_source_sha256": "1388b482cb6f4c0188ddd88cd6e7537707bc8d0ac4ab0288f2a27bb764ab54f3",
+      "line_endings_normalized": true
+    },
+    {
+      "path": "source/CampusLink/\u798f\u5e2e\u5e2e\u6821\u56ed\u4e92\u52a9\u9996\u9875.png",
+      "tested_original_sha256": "0dc114f50b3263803e2fbb2613eee7ddfddd1d46539c0c722f1a64af83b27c54",
+      "git_source_sha256": "0dc114f50b3263803e2fbb2613eee7ddfddd1d46539c0c722f1a64af83b27c54",
+      "line_endings_normalized": false
+    }
+  ]
+}

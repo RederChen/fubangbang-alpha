@@ -1,0 +1,11 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-8.4.2, pluggy-1.7.0
+rootdir: <verification-workspace>\work\sprint4-delivery-reproduction-1795437037
+plugins: anyio-4.15.1
+collected 16 items
+
+scripts\test_delivery_source.py ............                             [ 75%]
+deploy\test_start.py ....                                                [100%]
+
+- generated xml file: <verification-workspace>\outputs\Sprint4_Delivery\evidence\fresh-delivery-tests.xml -
+============================= 16 passed in 0.44s ==============================

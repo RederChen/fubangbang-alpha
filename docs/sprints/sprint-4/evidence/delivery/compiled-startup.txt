@@ -1,0 +1,732 @@
+> fubangbang-frontend@1.0.0 start:delivery
+> node scripts/start_delivery.js
+
+INFO:     Started server process [41120]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55300 - "GET /api/health HTTP/1.1" 200 OK
+Local compiled delivery + SQLite: http://127.0.0.1:8080/ (Ctrl+C stops the service)
+INFO:     127.0.0.1:62062 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /idle HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /publish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /product/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /forum HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /api/not-a-route HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62062 - "GET /assets/not-a-file.js HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62063 - "GET /assets/AccountSettings-DAViaagL.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/avatars/avatar_fzu_daily.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/avatars/avatar_lime.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/avatars/avatar_math.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/avatars/avatar_taro.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Favorites-D5D3OIum.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/ForumList-DXim6Sh-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/ForumPostCard-DPxUT_9i.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/ForumPostCard-hxxq1oO5.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Home-63som_Xc.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Home-DJQJXUC9.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/IdleMarket-BCiAqpG6.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/IdleMarket-DhIsDA5s.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/images/forum_freshman.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/images/forum_library.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/images/goods_airpods.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/images/goods_desk_lamp.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/images/goods_math_book.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/images/icon_forum_chat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/images/icon_idle_bag.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/images/logo_brand_area.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/images/logo_brand_transparent.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/images/logo_clean_raw.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/images/logo_fubangbang_clean.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Login-DMjiRYHI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Login-Spg_BtfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/logo_fubangbang_clean-BNBqK5WB.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/MyProducts-Dh3qON0q.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Notifications-o49ppbkH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Notifications-vEfW2Bmf.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/PostEditor-kbdTdH2Y.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/PostEditor-O-M6QWd9.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/ProductCard-DQt-8R_R.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/ProductCard-Ds7meJ24.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Profile-4OaJl3Uo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Profile-BmjVMooI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Publish-BiRECcIo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Publish-CFr9b0Ah.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Register-BbzVtGoj.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Register-DmsrcjQr.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /assets/Transactions-B5RR_BX_.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /assets/Transactions-xg1YkHWo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62062 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62063 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /assets/Login-DMjiRYHI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /assets/Login-Spg_BtfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/logo_fubangbang_clean-BNBqK5WB.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/images/logo_fubangbang_clean.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/ProductCard-Ds7meJ24.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /assets/IdleMarket-BCiAqpG6.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62005 - "GET /assets/ProductCard-DQt-8R_R.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52230 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56872 - "GET /assets/IdleMarket-DhIsDA5s.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /product/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56872 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54653 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62005 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52230 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /api/products/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /api/products/1/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56677 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52230 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62141 - "GET /api/products/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53402 - "GET /publish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53402 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54580 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56351 - "GET /assets/Login-Spg_BtfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /assets/Login-DMjiRYHI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /assets/logo_fubangbang_clean-BNBqK5WB.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /assets/images/logo_fubangbang_clean.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /assets/Register-DmsrcjQr.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /assets/Register-BbzVtGoj.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56621 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /assets/Publish-CFr9b0Ah.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56351 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55256 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59653 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /assets/Publish-BiRECcIo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "POST /api/uploads HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61417 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /publish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "POST /api/products HTTP/1.1" 201 Created
+INFO:     127.0.0.1:59653 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55256 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56351 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53088 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53089 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /product/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56351 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "PUT /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53088 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /idle HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56351 - "GET /assets/IdleMarket-BCiAqpG6.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56621 - "GET /assets/ProductCard-Ds7meJ24.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59653 - "GET /assets/IdleMarket-DhIsDA5s.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50147 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /assets/ProductCard-DQt-8R_R.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/products?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/products?keyword=%E8%81%94%E8%B0%83%E6%95%99%E6%9D%90+1795437533491&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61417 - "GET /api/products?keyword=missing_1795437533491&page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55197 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/Login-Spg_BtfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55197 - "GET /assets/Login-DMjiRYHI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /assets/logo_fubangbang_clean-BNBqK5WB.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /assets/images/logo_fubangbang_clean.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61593 - "GET /register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/Register-DmsrcjQr.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /assets/Register-BbzVtGoj.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "POST /api/auth/register HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49701 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/IdleMarket-BCiAqpG6.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63384 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /assets/ProductCard-DQt-8R_R.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55197 - "GET /assets/ProductCard-Ds7meJ24.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/IdleMarket-DhIsDA5s.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /product/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49701 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55197 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63384 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64279 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "POST /api/products/2/favorite HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51634 - "GET /product/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61593 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/products/2/contact HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "POST /api/products/2/transactions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61593 - "GET /assets/Transactions-xg1YkHWo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /assets/Transactions-B5RR_BX_.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61752 - "GET /transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61752 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /assets/Transactions-B5RR_BX_.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61752 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/Transactions-xg1YkHWo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60714 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "PATCH /api/transactions/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "PATCH /api/transactions/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51634 - "GET /api/transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64977 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /publish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60714 - "GET /assets/Publish-CFr9b0Ah.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61752 - "GET /assets/Publish-BiRECcIo.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "POST /api/uploads HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49688 - "GET /api/uploads/f7d907b2f3f644eca829122e7f322c41.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64977 - "GET /api/products?keyword=%E5%A4%B1%E8%B4%A5%E9%87%8D%E8%AF%95%201795437533491 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "POST /api/products HTTP/1.1" 201 Created
+INFO:     127.0.0.1:61752 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60714 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61752 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56652 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56652 - "GET /my-products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61752 - "GET /assets/MyProducts-Dh3qON0q.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "GET /api/users/me/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "DELETE /api/products/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64977 - "GET /api/products/3 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50729 - "GET /forum/new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50729 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51233 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51233 - "GET /assets/Login-DMjiRYHI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50729 - "GET /assets/logo_fubangbang_clean-BNBqK5WB.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/Login-Spg_BtfZ.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50729 - "GET /assets/images/logo_fubangbang_clean.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /forum/999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51233 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50729 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62439 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64396 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56502 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62439 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51233 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51233 - "GET /api/forum/posts/999999999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56652 - "GET /forum/new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/PostEditor-kbdTdH2Y.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61752 - "GET /assets/PostEditor-O-M6QWd9.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "POST /api/uploads HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /forum/new HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54648 - "GET /api/forum/posts?keyword=%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E4%B9%A0%E7%BB%8F%E9%AA%8C%201795437533491 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "POST /api/forum/posts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54334 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54648 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /forum/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "PUT /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /forum/1/edit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64806 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64806 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64806 - "GET /assets/PostEditor-O-M6QWd9.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50317 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63535 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61274 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50317 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /assets/PostEditor-kbdTdH2Y.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59962 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /forum HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50317 - "GET /assets/ForumList-DXim6Sh-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58877 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64806 - "GET /assets/ForumPostCard-hxxq1oO5.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /assets/ForumPostCard-DPxUT_9i.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts?page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58656 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts?keyword=%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E4%B9%A0%E7%BB%8F%E9%AA%8C+1795437533491%E4%BF%AE%E8%AE%A2&page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts?keyword=%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E4%B9%A0%E7%BB%8F%E9%AA%8C+1795437533491%E4%BF%AE%E8%AE%A2&category=%E7%94%9F%E6%B4%BB&page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts?keyword=%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%AD%A6%E4%B9%A0%E7%BB%8F%E9%AA%8C+1795437533491%E4%BF%AE%E8%AE%A2&category=%E5%AD%A6%E4%B9%A0&page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50317 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58877 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61274 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64806 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58656 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /my-posts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/ForumList-DXim6Sh-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/ForumPostCard-DPxUT_9i.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /assets/ForumPostCard-hxxq1oO5.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/mine?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /assets/Home-63som_Xc.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/ProductCard-DQt-8R_R.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /assets/ProductCard-Ds7meJ24.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64392 - "GET /assets/Home-DJQJXUC9.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64065 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/images/icon_forum_chat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/images/icon_idle_bag.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /assets/images/logo_brand_transparent.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64065 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64392 - "GET /api/products?page_size=6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts?page_size=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64057 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "POST /api/forum/posts/1/comments HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /forum/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64806 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61274 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "PUT /api/forum/comments/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /forum/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "DELETE /api/forum/comments/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58656 - "POST /api/forum/posts/1/comments HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "POST /api/forum/posts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/2/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "POST /api/forum/posts/2/comments HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57334 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "DELETE /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57334 - "GET /api/forum/posts/2/comments HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50274 - "GET /forum HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50274 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65262 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65262 - "GET /assets/ForumList-DXim6Sh-.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50274 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63036 - "GET /assets/ForumPostCard-DPxUT_9i.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54738 - "GET /assets/ForumPostCard-hxxq1oO5.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57741 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50274 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61742 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:61742 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/mine?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61742 - "GET /api/forum/posts?page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61742 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /forum HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61742 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64057 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60275 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59286 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts?page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59286 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59286 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60275 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /forum/1/edit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60275 - "GET /assets/PostEditor-O-M6QWd9.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/PostEditor-kbdTdH2Y.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts?page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60275 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/ForumPostCard-DPxUT_9i.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60275 - "GET /assets/ForumList-DXim6Sh-.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /assets/ForumPostCard-hxxq1oO5.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49943 - "GET /api/forum/posts?page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts?page=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /forum/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49943 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60275 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60642 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60642 - "GET /api/forum/posts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/d116e98a25a2468eb56ab29420c84bbb.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "GET /api/forum/posts/1/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/forum/posts/1/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "PATCH /api/notifications/read-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/Notifications-o49ppbkH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "GET /assets/Notifications-vEfW2Bmf.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52975 - "GET /product/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52975 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52975 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58516 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58347 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65308 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52975 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58347 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60627 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58347 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60627 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "PUT /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /product/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "DELETE /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "PUT /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60642 - "POST /api/forum/posts HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49688 - "GET /forum/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58347 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58516 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49688 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/forum/posts/2/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "GET /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "PUT /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "POST /api/forum/posts/2/comments HTTP/1.1" 201 Created
+INFO:     127.0.0.1:62768 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60642 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60642 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60642 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54334 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62952 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62952 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62952 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62952 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62952 - "PATCH /api/notifications/8/read HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62952 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62952 - "GET /assets/PostDetail-IKWTZm6-.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62952 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62952 - "GET /api/forum/posts/2/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "PATCH /api/notifications/read-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications?page=1&unread_only=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "GET /notifications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60627 - "GET /assets/Notifications-vEfW2Bmf.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/Notifications-o49ppbkH.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58516 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "PATCH /api/notifications/3/read HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /assets/Transactions-B5RR_BX_.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /assets/Transactions-xg1YkHWo.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60627 - "GET /api/transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52225 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /product/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62952 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60875 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60875 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /forum/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60875 - "GET /api/forum/posts/2/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60875 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62952 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62768 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59063 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59063 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/forum/posts/2/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62768 - "GET /assets/Notifications-vEfW2Bmf.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59063 - "GET /assets/Notifications-o49ppbkH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62631 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/products/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/products/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/forum/posts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62631 - "GET /api/forum/posts/2/like HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59063 - "GET /api/forum/posts/2/comments?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52506 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53427 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53427 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52506 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53427 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55809 - "GET /assets/forum-BrZ6cmV9.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55012 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50117 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50117 - "GET /api/notifications?page=1&unread_only=false HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50117 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /favorites HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /assets/index-B7fXcbtH.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52573 - "GET /assets/index-BDCLbSPW.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52573 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /assets/Favorites-D5D3OIum.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52573 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /assets/RequestState-CLXDJQvb.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49789 - "GET /assets/RequestState-VauDjL7Z.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55280 - "GET /assets/ProductCard-DQt-8R_R.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64865 - "GET /assets/ProductCard-Ds7meJ24.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57098 - "GET /assets/trade-D6yTEeqY.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49789 - "GET /favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49789 - "GET /api/favorites HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /assets/avatars/avatar_cat.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49789 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "DELETE /api/products/2/favorite HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /assets/Profile-BmjVMooI.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /api/notifications/unread-count HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64865 - "GET /assets/product-DmNsS4pf.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /assets/forum-D1FcDVTK.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55280 - "GET /assets/Profile-4OaJl3Uo.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55280 - "GET /api/users/me/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /api/favorites HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/forum/posts/mine?page=1&page_size=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /api/transactions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /api/users/me HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:49789 - "GET /assets/Login-DMjiRYHI.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /assets/logo_fubangbang_clean-BNBqK5WB.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57098 - "GET /assets/Login-Spg_BtfZ.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /assets/images/logo_fubangbang_clean.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57098 - "GET /assets/images/fzu_campus_bg.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57098 - "GET /product/999999999 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57098 - "GET /assets/ProductDetail-BwZ81-Cn.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /assets/AppDialog-BIoXBWLL.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64865 - "GET /assets/LikeButton-C1hoGJsm.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:55280 - "GET /assets/LikeButton-ET7kDmxV.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49789 - "GET /assets/AppDialog-Cc3piVko.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /assets/ProductDetail-C4n2-0E3.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /api/products/999999999 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59310 - "GET /idle HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /assets/IdleMarket-DhIsDA5s.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /assets/IdleMarket-BCiAqpG6.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:59310 - "GET /api/products?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/products?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/uploads/24b53e2cf98c499fafd4238b75e2f4e5.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/products?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/products?page=1&page_size=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /api/uploads/e534738663e644dc9cd54c3e9ebb31c7.webp HTTP/1.1" 200 OK

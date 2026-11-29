@@ -1,0 +1,44 @@
+{
+  "startedAt": "2026-11-23T12:25:07.777Z",
+  "method": "Real Edge browser with live local API; isolated SQLite database",
+  "sourceState": "Sprint 4 selected baseline; inherited Sprint 3 implementation remains uncommitted",
+  "sourceFiles": {
+    "src/views/Publish.vue": "9df03a1658cfe6943f9bf068b080fb5ac4a9360e9e420b883870e48e90b04a87",
+    "src/composables/useProductCover.ts": "b5ac2aea9865ff7301a7a656865435d94f72ec1ddf4324fad8eaf93953f33c2b"
+  },
+  "checks": [
+    {
+      "id": "S4-A18-DETAIL",
+      "description": "Interrupted product detail is recoverable through Retry without a mock product",
+      "status": "PASS",
+      "actual": {
+        "failedRequests": 1,
+        "price": 18.5,
+        "recovered": true
+      }
+    },
+    {
+      "id": "BROWSER-ERRORS",
+      "description": "No uncaught browser page errors",
+      "status": "PASS",
+      "actual": {
+        "count": 0
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "screenshots/01-detail-request-failure.png",
+      "caption": "An interrupted product-detail request shows the network error and Retry action.",
+      "route": "/product/1"
+    },
+    {
+      "file": "screenshots/02-detail-request-recovered.png",
+      "caption": "Retry retrieves the real saved product after the interrupted detail request.",
+      "route": "/product/1"
+    }
+  ],
+  "pageErrors": [],
+  "status": "PASS",
+  "finishedAt": "2026-11-23T12:25:17.649Z"
+}

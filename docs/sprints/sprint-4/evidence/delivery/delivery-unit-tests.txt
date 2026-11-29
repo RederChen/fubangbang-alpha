@@ -1,0 +1,3 @@
+............                                                             [100%]
+- generated xml file: <verification-workspace>\outputs\Sprint4_Delivery\evidence\delivery-unit-tests.xml -
+12 passed in 0.29s

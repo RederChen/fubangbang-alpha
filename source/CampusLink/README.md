@@ -1,5 +1,7 @@
 # 福帮帮 (CampusLink) · 校园互助与闲置交易平台 · 前端
 
+> Current Alpha delivery: [installation, compiled local startup and packaging](DELIVERY.md). Frontend and backend are tracked together in the parent `fubangbang-alpha` repository. The compiled SQLite demonstration starts with `npm run start:delivery`; historical notes below retain their original context.
+
 > 2026-10-30 新版交接入口：[交接说明](docs/HANDOFF_20261030.md)、[项目进展报告](docs/PROJECT_PROGRESS_REPORT.md)、[验收与演示](docs/ACCEPTANCE_20261030.md)。Word 报告随外层交接 ZIP 提供。专业工具原型继续待办。
 
 > 福州大学 EE308FZ 软件工程课程项目 · UI & 汇报组 / 前端组
@@ -105,7 +107,7 @@ npm run start:release -- --restore <恢复命令返回的数据库标识>
 
 ## 交接包与演示
 
-代码提交后运行 `npm run build:release`、`npm run package:release`，生成配套前后端源码、编译后的页面、版本清单和 ZIP SHA-256。打包会拒绝未提交源码和过期构建；排除数据库、实际 `.env`、私密配置、缓存和依赖。交接到新机器仍需安装运行环境并配置数据库。
+运行 `npm run build:release`、`npm run package:release`，生成当前前后端源码、编译页面、源码快照清单和 ZIP SHA-256。支持当前单仓库结构；未提交版本按实际文件校验值标识。打包会拒绝与当前源码或构建不一致的文件；数据库、实际 `.env`、私密配置、缓存和依赖不随包分发。新机器安装依赖后，可用 `npm run start:delivery` 启动本地 SQLite 编译版，具体步骤见 [DELIVERY.md](DELIVERY.md)。
 
 建议课堂演示：账号 A 注册登录 → 上传封面并发布 → 刷新确认保存 → 搜索商品 → 账号 B 收藏、查看联系方式并申请预订 → A 接受并确认面交完成 → B 刷新看到已完成。再演示 A 发布校园经验 → B 搜索并评论 → A 刷新看到评论 → B 编辑本人评论。完整清单见 `docs/ACCEPTANCE_AND_DEMO.md`，最新证据见审计日志第 17 节。
 
